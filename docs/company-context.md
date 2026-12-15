@@ -6,7 +6,7 @@ Internal source of truth for agency website work. The owner supplied the confirm
 
 | Status | Fact or decision | Implication for the website |
 | --- | --- | --- |
-| Confirmed | The company is **Starter Shifter**, an agency helping businesses bring products and operations online. | Use this name; speak to establishing or improving digital presence and connected operations. |
+| Confirmed | The company is **Crediblitz**, an agency helping businesses bring products and operations online. | Use this name; speak to establishing or improving digital presence and connected operations. |
 | Confirmed | Clients can be anywhere globally. The agency welcomes businesses seeking ecommerce applications or broader digitalization, without a specific industry niche. | Describe the broad audience accurately; do not claim availability in every jurisdiction or language. |
 | Confirmed | The offering spans ecommerce development, research, creative direction, marketing, automation, integrations, operational systems, maintenance, and performance improvement. | Group services so the breadth is understandable; define each engagement's actual scope. |
 | Confirmed | The owner groups the general service offering into **Web application**, **Social media**, and **AI workflow** (2026-10-11). | Use these three groups in the homepage service section; specific capabilities and ongoing coverage still depend on the agreed scope. |
@@ -80,9 +80,9 @@ The owner says the client first signs the shared contract, pays the 40% advance,
 
 ## Confirmed onboarding information use (2026-10-11)
 
-The owner confirmed that Starter Shifter uses client-supplied onboarding details to understand the business and help prepare and deliver its agreed services. Starter Shifter manages this information and does not sell it or share the brief with other businesses for their own use. Client-facing copy should explain purpose and responsibility in plain language, without database or authentication terminology.
+The owner confirmed that Crediblitz uses client-supplied onboarding details to understand the business and help prepare and deliver its agreed services. Crediblitz manages this information and does not sell it or share the brief with other businesses for their own use. Client-facing copy should explain purpose and responsibility in plain language, without database or authentication terminology.
 
-The requested “company-only storage” wording cannot describe the current implementation literally: the portal uses Convex and authentication infrastructure. Distinguish Starter Shifter’s use and management of the brief from providers supporting the portal. Do not claim that no provider ever processes information. Retention/deletion details and a privacy-request contact remain unconfirmed and must not be invented. The owner requested a working acceptance-and-continue flow: the versioned, owner-confirmed project-use notice is available by default, while these additional settings are optional. Clients explicitly accept the current notice before starting the questions.
+The requested “company-only storage” wording cannot describe the current implementation literally: the portal uses Convex and authentication infrastructure. Distinguish Crediblitz’s use and management of the brief from providers supporting the portal. Do not claim that no provider ever processes information. Retention/deletion details and a privacy-request contact remain unconfirmed and must not be invented. The owner requested a working acceptance-and-continue flow: the versioned, owner-confirmed project-use notice is available by default, while these additional settings are optional. Clients explicitly accept the current notice before starting the questions.
 
 ## Writing and decision rules
 

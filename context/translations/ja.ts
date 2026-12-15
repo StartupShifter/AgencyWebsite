@@ -3,7 +3,7 @@ import type { TranslationDictionary } from "../i18n";
 /** Japanese (日本語) localization. */
 export const ja: TranslationDictionary = {
   brand: {
-    homeAriaLabel: "Starter Shifter ホーム",
+    homeAriaLabel: "Crediblitz ホーム",
     tagline: "あなたのビジネスを、つなぐ",
     footerNote: "最初のオンラインストアから、その背後にあるワークフローまで。あなたのビジネスを中心に構築します。",
     footerWorldwide: "世界中のビジネスとともに働いています。",
@@ -23,14 +23,14 @@ export const ja: TranslationDictionary = {
     supportAndCare: "サポートとケア",
     viewAllProducts: "すべての製品を見る",
     getStarted: "はじめる",
-    resourceNoteDefault: "Starter Shifter · リソース",
+    resourceNoteDefault: "Crediblitz · リソース",
     openNavigation: "ナビゲーションを開く",
     closeNavigation: "ナビゲーションを閉じる",
     loadingPage: "ページを読み込み中",
     explorePrefix: "詳しく見る: ",
     illustrationSuffix: "のイラスト",
     loading: {
-      site: "Starter Shifter を読み込み中",
+      site: "Crediblitz を読み込み中",
       signInOptions: "サインインのオプションを読み込み中",
       onboardingInformation: "オンボーディング情報を読み込み中",
       workspace: "ワークスペースを読み込み中",
@@ -41,44 +41,44 @@ export const ja: TranslationDictionary = {
 
   metadata: {
     home: {
-      title: "Starter Shifter — あなたのビジネスを、つなぐ",
+      title: "Crediblitz — あなたのビジネスを、つなぐ",
       description:
-        "Eコマース、クリエイティブディレクション、自動化、そしてつながるオペレーション。Starter Shifter は、ニーズに合わせたスコープで、ビジネスがオンラインで次の章を築くお手伝いをします。",
+        "Eコマース、クリエイティブディレクション、自動化、そしてつながるオペレーション。Crediblitz は、ニーズに合わせたスコープで、ビジネスがオンラインで次の章を築くお手伝いをします。",
     },
     about: {
-      title: "私たちについて — Starter Shifter",
+      title: "私たちについて — Crediblitz",
       description:
-        "リサーチ、デザイン、開発、自動化を通じて、世界中のビジネスがウェブサイト、ソーシャルプレゼンス、オペレーションをつなぐお手伝いをするエージェンシー、Starter Shifter をご紹介します。",
+        "リサーチ、デザイン、開発、自動化を通じて、世界中のビジネスがウェブサイト、ソーシャルプレゼンス、オペレーションをつなぐお手伝いをするエージェンシー、Crediblitz をご紹介します。",
     },
     faq: {
-      title: "よくある質問 — Starter Shifter",
+      title: "よくある質問 — Crediblitz",
       description:
-        "Starter Shifter の Basic プランと Pro プラン、オンボーディング、納品段階、ウェブサイト、連携、継続サポート、プロジェクトの始め方に関する回答。",
+        "Crediblitz の Basic プランと Pro プラン、オンボーディング、納品段階、ウェブサイト、連携、継続サポート、プロジェクトの始め方に関する回答。",
     },
     howWeWork: {
-      title: "私たちの働き方 — Starter Shifter",
+      title: "私たちの働き方 — Crediblitz",
       description:
-        "ディスカバリーとスコープから、デザイン、構築、公開、継続サポートまで、Starter Shifter が用いる納品段階。オンボーディングの要件と最初のリサーチ引き渡しを含みます。",
+        "ディスカバリーとスコープから、デザイン、構築、公開、継続サポートまで、Crediblitz が用いる納品段階。オンボーディングの要件と最初のリサーチ引き渡しを含みます。",
     },
     products: {
-      title: "製品・テンプレート — Starter Shifter",
+      title: "製品・テンプレート — Crediblitz",
       description:
-        "Starter Shifter のウェブサイト、アプリケーション、つながる体験をご覧ください。コンセプトのプレビューは、完成したクライアント作業とは別にラベル付けされます。",
+        "Crediblitz のウェブサイト、アプリケーション、つながる体験をご覧ください。コンセプトのプレビューは、完成したクライアント作業とは別にラベル付けされます。",
     },
     support: {
-      title: "サポートとケア — Starter Shifter",
+      title: "サポートとケア — Crediblitz",
       description:
-        "公開後のメンテナンス、サポート、継続的な改善を Starter Shifter がどのように扱うか。Basic と Pro の対応範囲を含みます。",
+        "公開後のメンテナンス、サポート、継続的な改善を Crediblitz がどのように扱うか。Basic と Pro の対応範囲を含みます。",
     },
-    privacy: { title: "プライバシー情報 — Starter Shifter" },
-    cookies: { title: "Cookie 情報 — Starter Shifter" },
-    terms: { title: "利用規約情報 — Starter Shifter" },
-    onboardingPrivacy: { title: "オンボーディング情報 — Starter Shifter" },
-    login: { title: "参加する | Starter Shifter" },
-    dashboard: { title: "クライアントワークスペース — Starter Shifter" },
-    dashboardPreview: { title: "あなたのワークスペース — Starter Shifter" },
-    onboarding: { title: "あなたのプロジェクト概要 — Starter Shifter" },
-    onboardingPreview: { title: "オンボーディングプレビュー — Starter Shifter" },
+    privacy: { title: "プライバシー情報 — Crediblitz" },
+    cookies: { title: "Cookie 情報 — Crediblitz" },
+    terms: { title: "利用規約情報 — Crediblitz" },
+    onboardingPrivacy: { title: "オンボーディング情報 — Crediblitz" },
+    login: { title: "参加する | Crediblitz" },
+    dashboard: { title: "クライアントワークスペース — Crediblitz" },
+    dashboardPreview: { title: "あなたのワークスペース — Crediblitz" },
+    onboarding: { title: "あなたのプロジェクト概要 — Crediblitz" },
+    onboardingPreview: { title: "オンボーディングプレビュー — Crediblitz" },
   },
 
   navigation: {
@@ -114,7 +114,7 @@ export const ja: TranslationDictionary = {
       },
     ],
     directLinks: [
-      { title: "私たちについて", description: "Starter Shifter とは何か、私たちの働き方。", href: "/about" },
+      { title: "私たちについて", description: "Crediblitz とは何か、私たちの働き方。", href: "/about" },
       { title: "料金", description: "Basic の構築と Pro の継続サポートを比較します。", href: "/#pricing" },
     ],
     cta: "はじめる",
@@ -123,7 +123,7 @@ export const ja: TranslationDictionary = {
   },
 
   footer: {
-    ariaLabel: "Starter Shifter フッター",
+    ariaLabel: "Crediblitz フッター",
     socialProfilesLabel: "ソーシャルプロフィール",
     policyNote: "ポリシーの状況と最新情報。",
     navigation: [
@@ -257,7 +257,7 @@ export const ja: TranslationDictionary = {
     about: {
       kicker: "私たちについて",
       titleLines: ["あなたのビジネスをオンラインに。", "すべてが連携して。"],
-      intro: "私たちは Starter Shifter です。ウェブサイト、ソーシャルプレゼンス、ワークフローを、連携して動くように構築します。",
+      intro: "私たちは Crediblitz です。ウェブサイト、ソーシャルプレゼンス、ワークフローを、連携して動くように構築します。",
       benefits: [
         { title: "構築する前の明確さ", description: "次の一手に方向性を与えるリサーチ。" },
         { title: "あなたのツールを、接続", description: "対応可能な連携。手作業を減らします。" },
@@ -396,12 +396,12 @@ export const ja: TranslationDictionary = {
 
   pages: {
     about: {
-      eyebrow: "Starter Shifter について",
+      eyebrow: "Crediblitz について",
       note: "世界中のビジネスとともに",
       titleLines: ["あなたのビジネス。", "その次の章"],
       titleMark: "オンラインへ。",
       lede:
-        "私たちは Starter Shifter。製品とオペレーションのオンライン化を支援するエージェンシーです。お客様が見るウェブサイトを、その背後にあるツールやワークフローと接続します。",
+        "私たちは Crediblitz。製品とオペレーションのオンライン化を支援するエージェンシーです。お客様が見るウェブサイトを、その背後にあるツールやワークフローと接続します。",
       primaryCta: "あなたのビジネスについて教えてください",
       secondaryCta: "プランを見る",
       facts: [
@@ -515,9 +515,9 @@ export const ja: TranslationDictionary = {
           label: "プランとスコープ",
           questions: [
             {
-              question: "Starter Shifter とは何ですか？",
+              question: "Crediblitz とは何ですか？",
               answer:
-                "Starter Shifter は、製品とオペレーションのオンライン化を支援するエージェンシーです。ウェブサイトや Eコマースアプリケーション、ソーシャルプレゼンス、チャットボットと自動化、連携、そしてその背後にあるシステムに取り組みます。お客様はどこに拠点を置いていてもよく、各スコープはビジネスを中心に形作られます。",
+                "Crediblitz は、製品とオペレーションのオンライン化を支援するエージェンシーです。ウェブサイトや Eコマースアプリケーション、ソーシャルプレゼンス、チャットボットと自動化、連携、そしてその背後にあるシステムに取り組みます。お客様はどこに拠点を置いていてもよく、各スコープはビジネスを中心に形作られます。",
             },
             {
               question: "Basic と Pro の違いは何ですか？",
@@ -651,7 +651,7 @@ export const ja: TranslationDictionary = {
             {
               question: "国外のビジネスとも仕事をしますか？",
               answer:
-                "はい。Starter Shifter は世界中のビジネスとともに働いています。すべての市場で現地の法務、税務、プラットフォーム対応を主張するわけではないため、お客様の管轄に固有の要件はプロジェクトごとに確認します。",
+                "はい。Crediblitz は世界中のビジネスとともに働いています。すべての市場で現地の法務、税務、プラットフォーム対応を主張するわけではないため、お客様の管轄に固有の要件はプロジェクトごとに確認します。",
             },
             {
               question: "私たちの情報はどのように扱われますか？",
@@ -1046,12 +1046,12 @@ export const ja: TranslationDictionary = {
       privacy: {
         title: "プライバシー情報。",
         description:
-          "Starter Shifter の完全なプライバシーポリシーは承認待ちです。以下の情報は現在のプロジェクト概要機能を説明するもので、完全なプライバシーポリシーではありません。",
+          "Crediblitz の完全なプライバシーポリシーは承認待ちです。以下の情報は現在のプロジェクト概要機能を説明するもので、完全なプライバシーポリシーではありません。",
         sections: [
           {
             heading: "プロジェクト概要",
             paragraph:
-              "概要はクライアントアカウントに保存され、一時停止、再開、回答の更新ができます。他のクライアントアカウントとは共有されません。アップロードしたプロジェクトファイルはワークスペースとともに保存され、お客様と Starter Shifter が利用できます。自分でアップロードしたファイルはワークスペースから削除できます。",
+              "概要はクライアントアカウントに保存され、一時停止、再開、回答の更新ができます。他のクライアントアカウントとは共有されません。アップロードしたプロジェクトファイルはワークスペースとともに保存され、お客様と Crediblitz が利用できます。自分でアップロードしたファイルはワークスペースから削除できます。",
           },
           {
             heading: "クライアントアカウントとオンボーディング",
@@ -1125,7 +1125,7 @@ export const ja: TranslationDictionary = {
         ],
         responsibilityHeading: "情報を管理するのは誰か",
         responsibilityParagraphAfter:
-          "自分の概要にはアカウントを通じてアクセスできます。他のクライアントアカウントからはアクセスできません。ポータルはアカウントのサインインと情報保存にサービスプロバイダーを利用しており、プロジェクト情報の管理責任は Starter Shifter にあります。",
+          "自分の概要にはアカウントを通じてアクセスできます。他のクライアントアカウントからはアクセスできません。ポータルはアカウントのサインインと情報保存にサービスプロバイダーを利用しており、プロジェクト情報の管理責任は Crediblitz にあります。",
         noticeHeading: "オンボーディング通知",
         keepingHeading: "情報の保持と質問への対応",
         contactPrefix: "情報に関する質問や要望は、こちらまでご連絡ください: ",
@@ -1191,7 +1191,7 @@ export const ja: TranslationDictionary = {
       storyDescription: "ビジネスに焦点を当てるための、いくつかの簡単なステップ。",
       journeyLabel: "ワークスペースの旅",
       steps: ["アカウントを作成する", "あなたのビジネスについて教えてください", "次の章を形作る"],
-      formPanelLabel: "Starter Shifter に参加",
+      formPanelLabel: "Crediblitz に参加",
       backToWebsite: "ウェブサイトに戻る",
       copyrightPrefix: "© ",
       accountPoliciesLabel: "アカウントポリシー",
@@ -1236,7 +1236,7 @@ export const ja: TranslationDictionary = {
       openProfileLabel: "プロフィールを開く",
       yourAccount: "あなたのアカウント",
       dashboardContentLabel: "ダッシュボードタブのコンテンツ",
-      footerBrand: "Starter Shifter · あなたのビジネスを、つなぐ。",
+      footerBrand: "Crediblitz · あなたのビジネスを、つなぐ。",
       projectPrivacy: "プロジェクトのプライバシー",
       connecting: "接続中",
       connectedWorkspace: "接続済みワークスペース",
@@ -1531,9 +1531,9 @@ export const ja: TranslationDictionary = {
   onboarding: {
     privacyCopy: {
       purpose:
-        "Starter Shifter は、共有いただいた情報を、ビジネスの理解、プロジェクトの準備、合意したサービスの提供に使用します。",
+        "Crediblitz は、共有いただいた情報を、ビジネスの理解、プロジェクトの準備、合意したサービスの提供に使用します。",
       responsibility:
-        "プロジェクト情報は Starter Shifter が管理します。情報を販売したり、他社の利用のために概要を共有したりすることはありません。",
+        "プロジェクト情報は Crediblitz が管理します。情報を販売したり、他社の利用のために概要を共有したりすることはありません。",
       safeSharing:
         "ビジネス情報と例があれば十分です。パスワード、支払い情報、お客様やチームに関する個人情報は含めないでください。",
     },
@@ -1541,7 +1541,7 @@ export const ja: TranslationDictionary = {
       storyLabel: "次の章はここから始まります",
       storyTitleLines: ["大きなアイデア。", "小さな一歩。"],
       storyFooterLines: ["物語はあなたが持ち込み、", "私たちは点と点をつなぐお手伝いをします。"],
-      greeting: "Starter Shifter へようこそ。",
+      greeting: "Crediblitz へようこそ。",
       greetingNamePrefix: "ようこそ、",
       heading: "あなたのビジネスについて教えてください。",
       descriptionPrefix:
@@ -1556,7 +1556,7 @@ export const ja: TranslationDictionary = {
       consentBefore: "私は ",
       consentLink: "プライバシー情報",
       consentAfter:
-        " を読み、Starter Shifter が私の情報をプロジェクトの準備と提供に使用することに同意します。",
+        " を読み、Crediblitz が私の情報をプロジェクトの準備と提供に使用することに同意します。",
       saving: "保存中…",
       begin: "始めましょう",
       paused: "オンボーディングは一時的に停止中です。再開したらお戻りください。",
@@ -1753,7 +1753,7 @@ export const ja: TranslationDictionary = {
       signingOut: "サインアウト中…",
       signOut: "サインアウト",
       yourProjectWorkspace: "プロジェクトワークスペース",
-      clientPortal: "Starter Shifter クライアントポータル",
+      clientPortal: "Crediblitz クライアントポータル",
       signOutError: "サインアウトできませんでした。もう一度お試しください。",
       saveProgressError: "進捗を保存できませんでした。もう一度お試しください。",
       unableToSaveProgress: "進捗を保存できません。",
@@ -1853,7 +1853,7 @@ export const ja: TranslationDictionary = {
       "自動化と連携",
       "メンテナンスとパフォーマンス",
     ],
-    headerLine: "Starter Shifter — プロジェクト概要",
+    headerLine: "Crediblitz — プロジェクト概要",
     nameLabel: "お名前",
     emailLabel: "メール",
     companyLabel: "会社（任意）",
@@ -1871,7 +1871,7 @@ export const ja: TranslationDictionary = {
     emailDraftReady:
       "メール下書きを開く準備ができました。メールアプリで確認し、準備ができたら送信してください。",
     downloadReady:
-      "プロジェクト概要がダウンロードに保存されました。Starter Shifter には何も送信されていません。",
+      "プロジェクト概要がダウンロードに保存されました。Crediblitz には何も送信されていません。",
     briefFields: {
       name: "名前: ",
       email: "メール: ",
@@ -1885,7 +1885,7 @@ export const ja: TranslationDictionary = {
       disclaimer: "この概要は話し合いの出発点であり、合意したスコープや見積もりではありません。",
     },
     emailSubjectPrefix: "プロジェクトのお問い合わせ — ",
-    downloadFileName: "starter-shifter-project-brief.txt",
+    downloadFileName: "crediblitz-project-brief.txt",
   },
 
   projects: [

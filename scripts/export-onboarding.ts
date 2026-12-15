@@ -5,7 +5,7 @@ const coreQuestionCount = SHARED_PAGES.reduce((sum, page) => sum + page.question
 const moduleQuestionCount = MODULE_PAGES.reduce((sum, page) => sum + page.questions.length, 0);
 const data = {
   meta: {
-    title: "Starter Shifter — Client Onboarding Questionnaire",
+    title: "Crediblitz — Client Onboarding Questionnaire",
     source: "Bootstrap snapshot only; live questionnaires are stored in Convex questionnaireVersions",
     questionnaireVersion: ONBOARDING_VERSION,
     totalQuestions: coreQuestionCount + moduleQuestionCount,

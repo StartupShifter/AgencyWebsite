@@ -1,4 +1,4 @@
-# Starter Shifter landing page
+# Crediblitz landing page
 
 Implementation notes, not additional company policy. Business copy remains governed by company-context.md and services.md.
 

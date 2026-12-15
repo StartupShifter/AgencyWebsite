@@ -22,7 +22,7 @@ const fontOptions = {
 assert.equal(getProjectReport(empty).buildStatus, "Build status not recorded");
 assert.equal(getProjectReport(empty).briefProgress.answered, 0);
 assert.equal(projectReportFilename("Élan / Studio", generatedAt), "elan-studio-project-report-2026-11-18.pdf");
-assert.equal(projectReportFilename("商店", generatedAt), "starter-shifter-project-report-2026-11-18.pdf");
+assert.equal(projectReportFilename("商店", generatedAt), "crediblitz-project-report-2026-11-18.pdf");
 
 const time = generatedAt.getTime();
 const build: WorkspaceData["stages"][number] = {

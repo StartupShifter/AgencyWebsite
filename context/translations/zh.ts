@@ -3,7 +3,7 @@ import type { TranslationDictionary } from "../i18n";
 /** Chinese (Simplified) localization. */
 export const zh: TranslationDictionary = {
   brand: {
-    homeAriaLabel: "Starter Shifter 首页",
+    homeAriaLabel: "Crediblitz 首页",
     tagline: "连接您的业务",
     footerNote: "从您的第一家在线商店到其背后的工作流程。围绕您的业务而构建。",
     footerWorldwide: "我们与全球各地的企业合作。",
@@ -23,14 +23,14 @@ export const zh: TranslationDictionary = {
     supportAndCare: "支持与关怀",
     viewAllProducts: "查看全部产品",
     getStarted: "开始使用",
-    resourceNoteDefault: "Starter Shifter · 资源",
+    resourceNoteDefault: "Crediblitz · 资源",
     openNavigation: "打开导航",
     closeNavigation: "关闭导航",
     loadingPage: "正在加载页面",
     explorePrefix: "探索 ",
     illustrationSuffix: " 插图",
     loading: {
-      site: "正在加载 Starter Shifter",
+      site: "正在加载 Crediblitz",
       signInOptions: "正在加载登录选项",
       onboardingInformation: "正在加载您的入职信息",
       workspace: "正在加载您的工作区",
@@ -41,44 +41,44 @@ export const zh: TranslationDictionary = {
 
   metadata: {
     home: {
-      title: "Starter Shifter — 连接您的业务",
+      title: "Crediblitz — 连接您的业务",
       description:
-        "电子商务、创意指导、自动化与互联运营。Starter Shifter 帮助企业在线上开启新篇章，服务范围围绕其需求量身定制。",
+        "电子商务、创意指导、自动化与互联运营。Crediblitz 帮助企业在线上开启新篇章，服务范围围绕其需求量身定制。",
     },
     about: {
-      title: "关于我们 — Starter Shifter",
+      title: "关于我们 — Crediblitz",
       description:
-        "了解 Starter Shifter，一家通过研究、设计、开发与自动化，帮助全球企业连接其网站、社交形象与运营的机构。",
+        "了解 Crediblitz，一家通过研究、设计、开发与自动化，帮助全球企业连接其网站、社交形象与运营的机构。",
     },
     faq: {
-      title: "常见问题 — Starter Shifter",
+      title: "常见问题 — Crediblitz",
       description:
-        "关于 Starter Shifter 的 Basic 与 Pro 套餐、入职、交付阶段、网站、集成、持续支持以及如何启动项目的解答。",
+        "关于 Crediblitz 的 Basic 与 Pro 套餐、入职、交付阶段、网站、集成、持续支持以及如何启动项目的解答。",
     },
     howWeWork: {
-      title: "我们的工作方式 — Starter Shifter",
+      title: "我们的工作方式 — Crediblitz",
       description:
-        "Starter Shifter 从发现与范围界定到设计、构建、上线与持续支持的交付阶段，包括入职要求与首次研究交接。",
+        "Crediblitz 从发现与范围界定到设计、构建、上线与持续支持的交付阶段，包括入职要求与首次研究交接。",
     },
     products: {
-      title: "产品与模板 — Starter Shifter",
+      title: "产品与模板 — Crediblitz",
       description:
-        "探索 Starter Shifter 的网站、应用与互联体验。概念预览与已完成的客户项目分开标注。",
+        "探索 Crediblitz 的网站、应用与互联体验。概念预览与已完成的客户项目分开标注。",
     },
     support: {
-      title: "支持与关怀 — Starter Shifter",
+      title: "支持与关怀 — Crediblitz",
       description:
-        "Starter Shifter 如何在上线后处理维护、支持与持续改进，包括 Basic 与 Pro 的覆盖边界。",
+        "Crediblitz 如何在上线后处理维护、支持与持续改进，包括 Basic 与 Pro 的覆盖边界。",
     },
-    privacy: { title: "隐私信息 — Starter Shifter" },
-    cookies: { title: "Cookie 信息 — Starter Shifter" },
-    terms: { title: "服务条款信息 — Starter Shifter" },
-    onboardingPrivacy: { title: "您的入职信息 — Starter Shifter" },
-    login: { title: "加入我们 | Starter Shifter" },
-    dashboard: { title: "客户工作区 — Starter Shifter" },
-    dashboardPreview: { title: "您的工作区 — Starter Shifter" },
-    onboarding: { title: "您的项目简报 — Starter Shifter" },
-    onboardingPreview: { title: "入职预览 — Starter Shifter" },
+    privacy: { title: "隐私信息 — Crediblitz" },
+    cookies: { title: "Cookie 信息 — Crediblitz" },
+    terms: { title: "服务条款信息 — Crediblitz" },
+    onboardingPrivacy: { title: "您的入职信息 — Crediblitz" },
+    login: { title: "加入我们 | Crediblitz" },
+    dashboard: { title: "客户工作区 — Crediblitz" },
+    dashboardPreview: { title: "您的工作区 — Crediblitz" },
+    onboarding: { title: "您的项目简报 — Crediblitz" },
+    onboardingPreview: { title: "入职预览 — Crediblitz" },
   },
 
   navigation: {
@@ -114,7 +114,7 @@ export const zh: TranslationDictionary = {
       },
     ],
     directLinks: [
-      { title: "关于我们", description: "Starter Shifter 是谁以及我们如何工作。", href: "/about" },
+      { title: "关于我们", description: "Crediblitz 是谁以及我们如何工作。", href: "/about" },
       { title: "定价", description: "比较 Basic 搭建与 Pro 持续支持。", href: "/#pricing" },
     ],
     cta: "开始使用",
@@ -123,7 +123,7 @@ export const zh: TranslationDictionary = {
   },
 
   footer: {
-    ariaLabel: "Starter Shifter 页脚",
+    ariaLabel: "Crediblitz 页脚",
     socialProfilesLabel: "社交主页",
     policyNote: "政策状态与当前信息。",
     navigation: [
@@ -257,7 +257,7 @@ export const zh: TranslationDictionary = {
     about: {
       kicker: "关于我们的一些情况",
       titleLines: ["您的业务在线。", "一切协同运作。"],
-      intro: "我们是 Starter Shifter。您的网站、社交形象与工作流，为协同运作而构建。",
+      intro: "我们是 Crediblitz。您的网站、社交形象与工作流，为协同运作而构建。",
       benefits: [
         { title: "构建之前先清晰", description: "为您的下一步指明方向的研究。" },
         { title: "您的工具，互联", description: "受支持的连接。更少的手动步骤。" },
@@ -395,12 +395,12 @@ export const zh: TranslationDictionary = {
 
   pages: {
     about: {
-      eyebrow: "关于 Starter Shifter",
+      eyebrow: "关于 Crediblitz",
       note: "与全球各地的企业合作",
       titleLines: ["您的业务。", "它的下一个篇章"],
       titleMark: "在线。",
       lede:
-        "我们是 Starter Shifter，一家帮助企业将产品与运营上线的机构。我们连接客户看到的网站与其背后的工具和工作流。",
+        "我们是 Crediblitz，一家帮助企业将产品与运营上线的机构。我们连接客户看到的网站与其背后的工具和工作流。",
       primaryCta: "向我们介绍您的业务",
       secondaryCta: "了解我们的套餐",
       facts: [
@@ -514,9 +514,9 @@ export const zh: TranslationDictionary = {
           label: "套餐与范围",
           questions: [
             {
-              question: "Starter Shifter 是什么？",
+              question: "Crediblitz 是什么？",
               answer:
-                "Starter Shifter 是一家帮助企业将产品与运营上线的机构。我们涉及网站与电商应用、社交形象、聊天机器人与自动化、集成，以及其背后的系统。客户可以位于任何地方，每个范围都围绕业务而打造。",
+                "Crediblitz 是一家帮助企业将产品与运营上线的机构。我们涉及网站与电商应用、社交形象、聊天机器人与自动化、集成，以及其背后的系统。客户可以位于任何地方，每个范围都围绕业务而打造。",
             },
             {
               question: "Basic 与 Pro 有什么区别？",
@@ -650,7 +650,7 @@ export const zh: TranslationDictionary = {
             {
               question: "您与贵国以外的企业合作吗？",
               answer:
-                "合作。Starter Shifter 与全球各地的企业合作。我们不声称在每个市场都具备本地法律、税务或平台覆盖，因此针对您辖区的特定要求会为您的项目确认。",
+                "合作。Crediblitz 与全球各地的企业合作。我们不声称在每个市场都具备本地法律、税务或平台覆盖，因此针对您辖区的特定要求会为您的项目确认。",
             },
             {
               question: "您如何处理我们的信息？",
@@ -1045,12 +1045,12 @@ export const zh: TranslationDictionary = {
       privacy: {
         title: "隐私信息。",
         description:
-          "Starter Shifter 的完整隐私政策正在等待批准。以下信息描述当前的项目简报功能；它并非完整的隐私政策。",
+          "Crediblitz 的完整隐私政策正在等待批准。以下信息描述当前的项目简报功能；它并非完整的隐私政策。",
         sections: [
           {
             heading: "您的项目简报",
             paragraph:
-              "您的简报保存到您的客户账户，以便您暂停、返回并更新答案。它不会与其他客户账户共享。上传的项目文件与您的工作区一起存储，可供您与 Starter Shifter 使用。您可以从工作区删除自己上传的文件。",
+              "您的简报保存到您的客户账户，以便您暂停、返回并更新答案。它不会与其他客户账户共享。上传的项目文件与您的工作区一起存储，可供您与 Crediblitz 使用。您可以从工作区删除自己上传的文件。",
           },
           {
             heading: "客户账户与入职",
@@ -1124,7 +1124,7 @@ export const zh: TranslationDictionary = {
         ],
         responsibilityHeading: "谁负责您的信息",
         responsibilityParagraphAfter:
-          "您可以通过账户访问自己的简报。其他客户账户无法访问它。我们的门户使用服务提供商来支持账户登录与信息存储；Starter Shifter 负责管理您的项目信息。",
+          "您可以通过账户访问自己的简报。其他客户账户无法访问它。我们的门户使用服务提供商来支持账户登录与信息存储；Crediblitz 负责管理您的项目信息。",
         noticeHeading: "您的入职通知",
         keepingHeading: "保留您的详情并回答您的问题",
         contactPrefix: "如对您的信息有疑问或请求，请联系 ",
@@ -1187,7 +1187,7 @@ export const zh: TranslationDictionary = {
       storyDescription: "几个简单步骤，让您的业务聚焦。",
       journeyLabel: "您的工作区旅程",
       steps: ["创建您的账户", "向我们介绍您的业务", "塑造您的下一个篇章"],
-      formPanelLabel: "加入 Starter Shifter",
+      formPanelLabel: "加入 Crediblitz",
       backToWebsite: "返回网站",
       copyrightPrefix: "© ",
       accountPoliciesLabel: "账户政策",
@@ -1232,7 +1232,7 @@ export const zh: TranslationDictionary = {
       openProfileLabel: "打开您的个人资料",
       yourAccount: "您的账户",
       dashboardContentLabel: "仪表板标签页内容",
-      footerBrand: "Starter Shifter · 连接您的业务。",
+      footerBrand: "Crediblitz · 连接您的业务。",
       projectPrivacy: "项目隐私",
       connecting: "正在连接",
       connectedWorkspace: "已连接的工作区",
@@ -1521,9 +1521,9 @@ export const zh: TranslationDictionary = {
   onboarding: {
     privacyCopy: {
       purpose:
-        "Starter Shifter 使用您分享的详情来了解您的业务、准备您的项目，并交付您与我们商定的服务。",
+        "Crediblitz 使用您分享的详情来了解您的业务、准备您的项目，并交付您与我们商定的服务。",
       responsibility:
-        "您的项目信息由 Starter Shifter 管理。我们不会出售您的详情，也不会与其他企业分享您的简报用于其自身用途。",
+        "您的项目信息由 Crediblitz 管理。我们不会出售您的详情，也不会与其他企业分享您的简报用于其自身用途。",
       safeSharing:
         "业务信息与示例即可。请勿包含密码、付款详情以及有关客户或团队的私人信息。",
     },
@@ -1531,7 +1531,7 @@ export const zh: TranslationDictionary = {
       storyLabel: "您的下一个篇章从这里开始",
       storyTitleLines: ["宏大的想法。", "小小的步伐。"],
       storyFooterLines: ["您带来故事。", "我们将帮您串联起来。"],
-      greeting: "欢迎来到 Starter Shifter。",
+      greeting: "欢迎来到 Crediblitz。",
       greetingNamePrefix: "欢迎，",
       heading: "让我们了解您的业务。",
       descriptionPrefix:
@@ -1546,7 +1546,7 @@ export const zh: TranslationDictionary = {
       consentBefore: "我已阅读 ",
       consentLink: "隐私信息",
       consentAfter:
-        " 并同意 Starter Shifter 使用我的详情来准备并交付我的项目。",
+        " 并同意 Crediblitz 使用我的详情来准备并交付我的项目。",
       saving: "正在保存…",
       begin: "开始吧",
       paused: "入职暂时暂停。请在重新开放后再来。",
@@ -1738,7 +1738,7 @@ export const zh: TranslationDictionary = {
       signingOut: "正在退出…",
       signOut: "退出",
       yourProjectWorkspace: "您的项目工作区",
-      clientPortal: "Starter Shifter 客户门户",
+      clientPortal: "Crediblitz 客户门户",
       signOutError: "无法退出。请重试。",
       saveProgressError: "无法保存您的进度。请重试。",
       unableToSaveProgress: "无法保存您的进度。",
@@ -1837,7 +1837,7 @@ export const zh: TranslationDictionary = {
       "自动化与集成",
       "维护与性能",
     ],
-    headerLine: "Starter Shifter — 项目简报",
+    headerLine: "Crediblitz — 项目简报",
     nameLabel: "您的姓名",
     emailLabel: "邮箱",
     companyLabel: "公司（可选）",
@@ -1855,7 +1855,7 @@ export const zh: TranslationDictionary = {
     emailDraftReady:
       "您的邮件草稿已准备好打开。请在邮件应用中审阅，并在准备好时发送。",
     downloadReady:
-      "您的项目简报已在下载中就绪。尚未向 Starter Shifter 发送任何内容。",
+      "您的项目简报已在下载中就绪。尚未向 Crediblitz 发送任何内容。",
     briefFields: {
       name: "姓名：",
       email: "邮箱：",
@@ -1869,7 +1869,7 @@ export const zh: TranslationDictionary = {
       disclaimer: "此简报是讨论的起点，而非已商定的范围或报价。",
     },
     emailSubjectPrefix: "项目咨询 — ",
-    downloadFileName: "starter-shifter-project-brief.txt",
+    downloadFileName: "crediblitz-project-brief.txt",
   },
 
   projects: [

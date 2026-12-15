@@ -120,7 +120,7 @@ export function createProjectReportPdf(data: WorkspaceData, options: ProjectRepo
     doc.addFileToVFS(`NotoSans-${style}.ttf`, font);
     doc.addFont(`NotoSans-${style}.ttf`, "NotoSans", style);
   }
-  doc.setProperties({ title: `${report.businessName} - Project progress report`, subject: "Onboarding, requirements and application delivery", author: "Starter Shifter", creator: "Starter Shifter client workspace" });
+  doc.setProperties({ title: `${report.businessName} - Project progress report`, subject: "Onboarding, requirements and application delivery", author: "Crediblitz", creator: "Crediblitz client workspace" });
   doc.setCreationDate(generatedAt);
   doc.setLanguage("en");
   const p = new ReportLayout(doc);
@@ -303,7 +303,7 @@ export function createProjectReportPdf(data: WorkspaceData, options: ProjectRepo
   const pages = doc.getNumberOfPages();
   for (let number = 1; number <= pages; number++) {
     doc.setPage(number);
-    p.text("Starter Shifter", M, 29, 9, true, C.green);
+    p.text("Crediblitz", M, 29, 9, true, C.green);
     p.text("Client project report", 435, 29, 8, false, C.muted);
     doc.setDrawColor(C.line).setLineWidth(0.6).line(M, 40, M + W, 40);
     doc.line(M, 799, M + W, 799);

@@ -41,7 +41,7 @@ These are public examples, not a representative survey of agencies. Public forms
 | [Google Search Central: site moves](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) | Describes URL mapping, redirects, indexing checks, and monitoring during a move. | Preserve important page links and search evidence; an existing site replacement needs a migration review. |
 | [Shopify: collecting contact information](https://help.shopify.com/en/manual/promoting-marketing/create-marketing/customer-contact-information) | Distinguishes contact information from email/SMS marketing opt-in. | Ask where permission and opt-outs are recorded. A customer list alone is not evidence of channel permission; verify relevant market and platform rules. |
 
-Sources accessed 2026-11-18. Wording in this questionnaire is tailored to Starter Shifter; no external template is reproduced wholesale.
+Sources accessed 2026-11-18. Wording in this questionnaire is tailored to Crediblitz; no external template is reproduced wholesale.
 
 ## Changes implemented
 
@@ -150,7 +150,7 @@ All original topics are retained because each supports a project decision. The t
 
 | ID | Original question | Revised question | Why retain / clarify it |
 | --- | --- | --- | --- |
-| P06.1 | Why do you want Starter Shifter's help now? | What made you start this project now? | This tells us what needs attention first and what would make the project useful. |
+| P06.1 | Why do you want Crediblitz's help now? | What made you start this project now? | This tells us what needs attention first and what would make the project useful. |
 | P06.2 | What would you most like this project to improve? | What are the three most important improvements you want? | Your priority helps us make trade-offs when time, budget, or capacity is limited. |
 | P06.3 | What result would make this project worthwhile to you? | What outcome would make this project worthwhile? | We compare this goal with your starting point before agreeing realistic success measures. |
 

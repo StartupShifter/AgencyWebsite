@@ -3,7 +3,7 @@ import type { TranslationDictionary } from "../i18n";
 /** French (Français) localization. */
 export const fr: TranslationDictionary = {
   brand: {
-    homeAriaLabel: "Accueil Starter Shifter",
+    homeAriaLabel: "Accueil Crediblitz",
     tagline: "Votre entreprise, connectée",
     footerNote: "De votre première boutique en ligne aux flux de travail qui la soutiennent. Construit autour de votre entreprise.",
     footerWorldwide: "Nous travaillons avec des entreprises du monde entier.",
@@ -23,14 +23,14 @@ export const fr: TranslationDictionary = {
     supportAndCare: "Assistance et suivi",
     viewAllProducts: "Voir tous les produits",
     getStarted: "Commencer",
-    resourceNoteDefault: "Starter Shifter · Ressources",
+    resourceNoteDefault: "Crediblitz · Ressources",
     openNavigation: "Ouvrir la navigation",
     closeNavigation: "Fermer la navigation",
     loadingPage: "Chargement de la page",
     explorePrefix: "Explorer ",
     illustrationSuffix: " illustration",
     loading: {
-      site: "Chargement de Starter Shifter",
+      site: "Chargement de Crediblitz",
       signInOptions: "Chargement des options de connexion",
       onboardingInformation: "Chargement de vos informations d'intégration",
       workspace: "Chargement de votre espace de travail",
@@ -41,44 +41,44 @@ export const fr: TranslationDictionary = {
 
   metadata: {
     home: {
-      title: "Starter Shifter — Votre entreprise, connectée",
+      title: "Crediblitz — Votre entreprise, connectée",
       description:
-        "E-commerce, direction créative, automatisation et opérations connectées. Starter Shifter aide les entreprises à construire leur prochain chapitre en ligne, avec un périmètre défini selon leurs besoins.",
+        "E-commerce, direction créative, automatisation et opérations connectées. Crediblitz aide les entreprises à construire leur prochain chapitre en ligne, avec un périmètre défini selon leurs besoins.",
     },
     about: {
-      title: "À propos — Starter Shifter",
+      title: "À propos — Crediblitz",
       description:
-        "Découvrez Starter Shifter, une agence qui aide les entreprises du monde entier à connecter leurs sites web, leur présence sociale et leurs opérations grâce à la recherche, au design, au développement et à l'automatisation.",
+        "Découvrez Crediblitz, une agence qui aide les entreprises du monde entier à connecter leurs sites web, leur présence sociale et leurs opérations grâce à la recherche, au design, au développement et à l'automatisation.",
     },
     faq: {
-      title: "FAQ — Starter Shifter",
+      title: "FAQ — Crediblitz",
       description:
-        "Réponses sur les offres Basic et Pro de Starter Shifter, l'intégration, les étapes de livraison, les sites web, les intégrations, le suivi continu et la façon de démarrer un projet.",
+        "Réponses sur les offres Basic et Pro de Crediblitz, l'intégration, les étapes de livraison, les sites web, les intégrations, le suivi continu et la façon de démarrer un projet.",
     },
     howWeWork: {
-      title: "Notre méthode — Starter Shifter",
+      title: "Notre méthode — Crediblitz",
       description:
-        "Les étapes de livraison utilisées par Starter Shifter, de la découverte et du cadrage au design, à la construction, au lancement et au suivi continu, y compris les prérequis d'intégration et la première remise de recherche.",
+        "Les étapes de livraison utilisées par Crediblitz, de la découverte et du cadrage au design, à la construction, au lancement et au suivi continu, y compris les prérequis d'intégration et la première remise de recherche.",
     },
     products: {
-      title: "Produits et modèles — Starter Shifter",
+      title: "Produits et modèles — Crediblitz",
       description:
-        "Découvrez les sites web, applications et expériences connectées de Starter Shifter. Les aperçus de concept sont étiquetés séparément du travail client terminé.",
+        "Découvrez les sites web, applications et expériences connectées de Crediblitz. Les aperçus de concept sont étiquetés séparément du travail client terminé.",
     },
     support: {
-      title: "Assistance et suivi — Starter Shifter",
+      title: "Assistance et suivi — Crediblitz",
       description:
-        "Comment Starter Shifter gère la maintenance, l'assistance et l'amélioration continue après le lancement, y compris les limites de couverture de Basic et Pro.",
+        "Comment Crediblitz gère la maintenance, l'assistance et l'amélioration continue après le lancement, y compris les limites de couverture de Basic et Pro.",
     },
-    privacy: { title: "Informations de confidentialité — Starter Shifter" },
-    cookies: { title: "Informations sur les cookies — Starter Shifter" },
-    terms: { title: "Informations sur les conditions de service — Starter Shifter" },
-    onboardingPrivacy: { title: "Vos informations d'intégration — Starter Shifter" },
-    login: { title: "Rejoignez-nous | Starter Shifter" },
-    dashboard: { title: "Espace client — Starter Shifter" },
-    dashboardPreview: { title: "Votre espace de travail — Starter Shifter" },
-    onboarding: { title: "Votre brief de projet — Starter Shifter" },
-    onboardingPreview: { title: "Aperçu de l'intégration — Starter Shifter" },
+    privacy: { title: "Informations de confidentialité — Crediblitz" },
+    cookies: { title: "Informations sur les cookies — Crediblitz" },
+    terms: { title: "Informations sur les conditions de service — Crediblitz" },
+    onboardingPrivacy: { title: "Vos informations d'intégration — Crediblitz" },
+    login: { title: "Rejoignez-nous | Crediblitz" },
+    dashboard: { title: "Espace client — Crediblitz" },
+    dashboardPreview: { title: "Votre espace de travail — Crediblitz" },
+    onboarding: { title: "Votre brief de projet — Crediblitz" },
+    onboardingPreview: { title: "Aperçu de l'intégration — Crediblitz" },
   },
 
   navigation: {
@@ -114,7 +114,7 @@ export const fr: TranslationDictionary = {
       },
     ],
     directLinks: [
-      { title: "À propos", description: "Qui est Starter Shifter et comment nous travaillons.", href: "/about" },
+      { title: "À propos", description: "Qui est Crediblitz et comment nous travaillons.", href: "/about" },
       { title: "Tarifs", description: "Comparez la mise en place Basic et le suivi continu Pro.", href: "/#pricing" },
     ],
     cta: "Commencer",
@@ -123,7 +123,7 @@ export const fr: TranslationDictionary = {
   },
 
   footer: {
-    ariaLabel: "Pied de page Starter Shifter",
+    ariaLabel: "Pied de page Crediblitz",
     socialProfilesLabel: "Profils sociaux",
     policyNote: "Statut des politiques et informations actuelles.",
     navigation: [
@@ -257,7 +257,7 @@ export const fr: TranslationDictionary = {
     about: {
       kicker: "Un peu à notre sujet",
       titleLines: ["Votre entreprise en ligne.", "Tout fonctionne ensemble."],
-      intro: "Nous sommes Starter Shifter. Votre site web, votre présence sociale et vos flux de travail, construits pour fonctionner ensemble.",
+      intro: "Nous sommes Crediblitz. Votre site web, votre présence sociale et vos flux de travail, construits pour fonctionner ensemble.",
       benefits: [
         { title: "De la clarté avant de construire", description: "Une recherche qui donne une direction à votre prochaine étape." },
         { title: "Vos outils, connectés", description: "Des connexions prises en charge. Moins d'étapes manuelles." },
@@ -395,12 +395,12 @@ export const fr: TranslationDictionary = {
 
   pages: {
     about: {
-      eyebrow: "À propos de Starter Shifter",
+      eyebrow: "À propos de Crediblitz",
       note: "Nous travaillons avec des entreprises du monde entier",
       titleLines: ["Votre entreprise.", "Son prochain chapitre"],
       titleMark: "en ligne.",
       lede:
-        "Nous sommes Starter Shifter, une agence qui aide les entreprises à mettre leurs produits et opérations en ligne. Nous connectons le site web que voient vos clients aux outils et flux de travail qui se cachent derrière.",
+        "Nous sommes Crediblitz, une agence qui aide les entreprises à mettre leurs produits et opérations en ligne. Nous connectons le site web que voient vos clients aux outils et flux de travail qui se cachent derrière.",
       primaryCta: "Parlez-nous de votre entreprise",
       secondaryCta: "Découvrir nos offres",
       facts: [
@@ -514,9 +514,9 @@ export const fr: TranslationDictionary = {
           label: "Offres et périmètre",
           questions: [
             {
-              question: "Qu'est-ce que Starter Shifter ?",
+              question: "Qu'est-ce que Crediblitz ?",
               answer:
-                "Starter Shifter est une agence qui aide les entreprises à mettre leurs produits et opérations en ligne. Nous travaillons sur les sites web et applications e-commerce, la présence sociale, les chatbots et l'automatisation, les intégrations et les systèmes qui se cachent derrière. Les clients peuvent être basés n'importe où, et chaque périmètre est façonné autour de l'entreprise.",
+                "Crediblitz est une agence qui aide les entreprises à mettre leurs produits et opérations en ligne. Nous travaillons sur les sites web et applications e-commerce, la présence sociale, les chatbots et l'automatisation, les intégrations et les systèmes qui se cachent derrière. Les clients peuvent être basés n'importe où, et chaque périmètre est façonné autour de l'entreprise.",
             },
             {
               question: "Quelle est la différence entre Basic et Pro ?",
@@ -650,7 +650,7 @@ export const fr: TranslationDictionary = {
             {
               question: "Travaillez-vous avec des entreprises hors de votre pays ?",
               answer:
-                "Oui. Starter Shifter travaille avec des entreprises du monde entier. Nous ne revendiquons pas de couverture légale, fiscale ou de plateforme locale sur tous les marchés, donc les exigences propres à votre juridiction sont confirmées pour votre projet.",
+                "Oui. Crediblitz travaille avec des entreprises du monde entier. Nous ne revendiquons pas de couverture légale, fiscale ou de plateforme locale sur tous les marchés, donc les exigences propres à votre juridiction sont confirmées pour votre projet.",
             },
             {
               question: "Comment gérez-vous nos informations ?",
@@ -1045,12 +1045,12 @@ export const fr: TranslationDictionary = {
       privacy: {
         title: "Informations de confidentialité.",
         description:
-          "La politique de confidentialité complète de Starter Shifter est en attente d'approbation. Les informations ci-dessous décrivent la fonctionnalité actuelle de brief de projet ; il ne s'agit pas d'une politique de confidentialité complète.",
+          "La politique de confidentialité complète de Crediblitz est en attente d'approbation. Les informations ci-dessous décrivent la fonctionnalité actuelle de brief de projet ; il ne s'agit pas d'une politique de confidentialité complète.",
         sections: [
           {
             heading: "Votre brief de projet",
             paragraph:
-              "Votre brief est enregistré dans votre compte client pour que vous puissiez mettre en pause, revenir et mettre à jour vos réponses. Il n'est pas partagé avec d'autres comptes clients. Les fichiers de projet importés sont stockés avec votre espace de travail et sont disponibles pour vous et Starter Shifter. Vous pouvez supprimer vos propres fichiers importés de l'espace de travail.",
+              "Votre brief est enregistré dans votre compte client pour que vous puissiez mettre en pause, revenir et mettre à jour vos réponses. Il n'est pas partagé avec d'autres comptes clients. Les fichiers de projet importés sont stockés avec votre espace de travail et sont disponibles pour vous et Crediblitz. Vous pouvez supprimer vos propres fichiers importés de l'espace de travail.",
           },
           {
             heading: "Comptes clients et intégration",
@@ -1124,7 +1124,7 @@ export const fr: TranslationDictionary = {
         ],
         responsibilityHeading: "Qui s'occupe de vos informations",
         responsibilityParagraphAfter:
-          "Vous pouvez accéder à votre propre brief via votre compte. Les autres comptes clients ne peuvent pas y accéder. Notre portail utilise des prestataires pour la connexion au compte et le stockage des informations ; Starter Shifter est responsable de la gestion des informations de votre projet.",
+          "Vous pouvez accéder à votre propre brief via votre compte. Les autres comptes clients ne peuvent pas y accéder. Notre portail utilise des prestataires pour la connexion au compte et le stockage des informations ; Crediblitz est responsable de la gestion des informations de votre projet.",
         noticeHeading: "Votre avis d'intégration",
         keepingHeading: "Conserver vos informations et répondre à vos questions",
         contactPrefix: "Pour toute question ou demande concernant vos informations, contactez ",
@@ -1187,7 +1187,7 @@ export const fr: TranslationDictionary = {
       storyDescription: "Quelques étapes simples pour mettre votre entreprise au point.",
       journeyLabel: "Le parcours de votre espace de travail",
       steps: ["Créez votre compte", "Parlez-nous de votre entreprise", "Donnez forme à votre prochain chapitre"],
-      formPanelLabel: "Rejoindre Starter Shifter",
+      formPanelLabel: "Rejoindre Crediblitz",
       backToWebsite: "Retour au site",
       copyrightPrefix: "© ",
       accountPoliciesLabel: "Politiques du compte",
@@ -1232,7 +1232,7 @@ export const fr: TranslationDictionary = {
       openProfileLabel: "Ouvrir votre profil",
       yourAccount: "Votre compte",
       dashboardContentLabel: "Contenu de l'onglet du tableau de bord",
-      footerBrand: "Starter Shifter · Votre entreprise, connectée.",
+      footerBrand: "Crediblitz · Votre entreprise, connectée.",
       projectPrivacy: "Confidentialité du projet",
       connecting: "Connexion",
       connectedWorkspace: "Espace de travail connecté",
@@ -1503,15 +1503,15 @@ export const fr: TranslationDictionary = {
 
   onboarding: {
     privacyCopy: {
-      purpose: "Starter Shifter utilise les informations que vous partagez pour comprendre votre entreprise, préparer votre projet et livrer les services convenus avec nous.",
-      responsibility: "Les informations de votre projet sont gérées par Starter Shifter. Nous ne vendons pas vos informations ni ne partageons votre brief avec d'autres entreprises pour leur propre usage.",
+      purpose: "Crediblitz utilise les informations que vous partagez pour comprendre votre entreprise, préparer votre projet et livrer les services convenus avec nous.",
+      responsibility: "Les informations de votre projet sont gérées par Crediblitz. Nous ne vendons pas vos informations ni ne partageons votre brief avec d'autres entreprises pour leur propre usage.",
       safeSharing: "Les informations et exemples métier suffisent. Laissez de côté les mots de passe, les données de paiement et les informations privées sur vos clients ou votre équipe.",
     },
     welcome: {
       storyLabel: "Votre prochain chapitre commence ici",
       storyTitleLines: ["De grandes idées.", "De petits pas."],
       storyFooterLines: ["Vous apportez l'histoire.", "Nous vous aidons à relier les points."],
-      greeting: "Bienvenue chez Starter Shifter.",
+      greeting: "Bienvenue chez Crediblitz.",
       greetingNamePrefix: "Bienvenue, ",
       heading: "Faisons connaissance avec votre entreprise.",
       descriptionPrefix: "Parlez-nous de votre entreprise, une question à la fois. Votre parcours actuel compte ",
@@ -1523,7 +1523,7 @@ export const fr: TranslationDictionary = {
       ],
       consentBefore: "J'ai lu la ",
       consentLink: "politique de confidentialité",
-      consentAfter: " et j'accepte que Starter Shifter utilise mes informations pour préparer et livrer mon projet.",
+      consentAfter: " et j'accepte que Crediblitz utilise mes informations pour préparer et livrer mon projet.",
       saving: "Enregistrement…",
       begin: "Commençons",
       paused: "L'intégration est temporairement en pause. Revenez à sa réouverture.",
@@ -1704,7 +1704,7 @@ export const fr: TranslationDictionary = {
       signingOut: "Déconnexion…",
       signOut: "Se déconnecter",
       yourProjectWorkspace: "L'espace de travail de votre projet",
-      clientPortal: "Portail client Starter Shifter",
+      clientPortal: "Portail client Crediblitz",
       signOutError: "Impossible de vous déconnecter. Réessayez.",
       saveProgressError: "Impossible d'enregistrer votre progression. Réessayez.",
       unableToSaveProgress: "Impossible d'enregistrer votre progression.",
@@ -1802,7 +1802,7 @@ export const fr: TranslationDictionary = {
       "Automatisation et intégrations",
       "Maintenance et performance",
     ],
-    headerLine: "Starter Shifter — Brief de projet",
+    headerLine: "Crediblitz — Brief de projet",
     nameLabel: "Votre nom",
     emailLabel: "E-mail",
     companyLabel: "Entreprise (optionnel)",
@@ -1818,7 +1818,7 @@ export const fr: TranslationDictionary = {
     openEmailDraft: "Ouvrir le brouillon d'e-mail",
     downloadBrief: "Télécharger le brief de projet",
     emailDraftReady: "Votre brouillon d'e-mail est prêt à ouvrir. Relisez-le dans votre application de messagerie et envoyez-le quand vous êtes prêt.",
-    downloadReady: "Votre brief de projet est prêt dans vos téléchargements. Rien n'a été envoyé à Starter Shifter.",
+    downloadReady: "Votre brief de projet est prêt dans vos téléchargements. Rien n'a été envoyé à Crediblitz.",
     briefFields: {
       name: "Nom : ",
       email: "E-mail : ",
@@ -1832,7 +1832,7 @@ export const fr: TranslationDictionary = {
       disclaimer: "Ce brief est un point de départ pour la discussion, pas un périmètre ni un devis convenus.",
     },
     emailSubjectPrefix: "Demande de projet — ",
-    downloadFileName: "starter-shifter-brief-de-projet.txt",
+    downloadFileName: "crediblitz-brief-de-projet.txt",
   },
 
   projects: [

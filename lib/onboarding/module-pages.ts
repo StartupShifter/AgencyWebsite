@@ -904,8 +904,8 @@ export const MODULE_PAGES: Page[] = [
         "why": "We plan responsibilities and approvals around the agreement; ongoing production needs defined coverage.",
         "optionLabels": {
           "Client": "Our team",
-          "Agency where agreed": "Starter Shifter, for agreed work",
-          "Shared": "Our team and Starter Shifter together"
+          "Agency where agreed": "Crediblitz, for agreed work",
+          "Shared": "Our team and Crediblitz together"
         }
       },
       {
@@ -1642,7 +1642,7 @@ export const MODULE_PAGES: Page[] = [
         "help": "Choose roles and describe their access; do not provide real private records.",
         "why": "We use these boundaries to plan permissions for staff, customers, and providers.",
         "optionLabels": {
-          "Agency for agreed work": "Starter Shifter, only for agreed work"
+          "Agency for agreed work": "Crediblitz, only for agreed work"
         }
       },
       {

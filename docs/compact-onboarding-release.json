@@ -1782,9 +1782,9 @@
             "id": "M14.3",
             "label": "Who will create, approve, and publish social content?",
             "optionLabels": {
-              "Agency where agreed": "Starter Shifter, for agreed work",
+              "Agency where agreed": "Crediblitz, for agreed work",
               "Client": "Our team",
-              "Shared": "Our team and Starter Shifter together"
+              "Shared": "Our team and Crediblitz together"
             },
             "options": [
               "Client",
@@ -2552,7 +2552,7 @@
             "id": "M25.1",
             "label": "Who may view or change private information?",
             "optionLabels": {
-              "Agency for agreed work": "Starter Shifter, only for agreed work"
+              "Agency for agreed work": "Crediblitz, only for agreed work"
             },
             "options": [
               "Project owner",
@@ -2692,7 +2692,7 @@
             "id": "P13.3",
             "label": "Who will run the store and marketing after launch?",
             "optionLabels": {
-              "Agency for agreed work": "Starter Shifter for agreed tasks",
+              "Agency for agreed work": "Crediblitz for agreed tasks",
               "Me/my team": "Me or my team",
               "Need help deciding": "Help us decide ownership",
               "Shared": "Shared responsibilities to agree"

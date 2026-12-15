@@ -1,4 +1,4 @@
-# Questions for Starter Shifter
+# Questions for Crediblitz
 
 Write your response after **Answer:** for any question. Leave unanswered items as `TBD`. These questions are internal; they are not policies or website copy. When an answer is final, update [company-context.md](company-context.md) or [services.md](services.md), including any scope limits. The company name, global audience, Basic/Pro prices and responsibility boundaries, 40% advance, and initial research/Figma draft are already recorded there.
 
@@ -37,7 +37,7 @@ Please provide the company examples, application links, and social handles you m
 ## P2 — service and operating details
 
 ### Q7. Which platforms and integrations are supported today?
-Beyond Shopify and WordPress + WooCommerce, which ecommerce platforms, social networks, chatbot channels, shipping providers, inventory tools, ERP/CRM systems, and specific integrations can Starter Shifter actually deliver? Which need feasibility review?
+Beyond Shopify and WordPress + WooCommerce, which ecommerce platforms, social networks, chatbot channels, shipping providers, inventory tools, ERP/CRM systems, and specific integrations can Crediblitz actually deliver? Which need feasibility review?
 
 **Answer:** TBD
 

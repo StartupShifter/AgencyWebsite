@@ -896,7 +896,7 @@ export const SHARED_PAGES: Page[] = [
         ],
         "optionLabels": {
           "Me/my team": "Me or my team",
-          "Agency for agreed work": "Starter Shifter for agreed tasks",
+          "Agency for agreed work": "Crediblitz for agreed tasks",
           "Shared": "Shared responsibilities to agree",
           "Need help deciding": "Help us decide ownership"
         }

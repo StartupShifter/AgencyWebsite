@@ -61,5 +61,5 @@ export function getProjectReport(data: WorkspaceData) {
 export function projectReportFilename(businessName: string, generatedAt: Date) {
   const name = businessName.normalize("NFKD").replace(/[\u0300-\u036f]/g, "")
     .toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "").slice(0, 70);
-  return `${name || "starter-shifter"}-project-report-${generatedAt.toISOString().slice(0, 10)}.pdf`;
+  return `${name || "crediblitz"}-project-report-${generatedAt.toISOString().slice(0, 10)}.pdf`;
 }

@@ -3,7 +3,7 @@ import type { TranslationDictionary } from "../i18n";
 /** Korean (한국어) localization. */
 export const ko: TranslationDictionary = {
   brand: {
-    homeAriaLabel: "Starter Shifter 홈",
+    homeAriaLabel: "Crediblitz 홈",
     tagline: "당신의 비즈니스를 하나로 연결합니다",
     footerNote: "첫 온라인 스토어부터 그 뒤를 받쳐 주는 워크플로까지. 당신의 비즈니스를 중심으로 설계되었습니다.",
     footerWorldwide: "전 세계의 비즈니스와 함께 일합니다.",
@@ -23,14 +23,14 @@ export const ko: TranslationDictionary = {
     supportAndCare: "지원 및 관리",
     viewAllProducts: "모든 제품 보기",
     getStarted: "시작하기",
-    resourceNoteDefault: "Starter Shifter · 자료",
+    resourceNoteDefault: "Crediblitz · 자료",
     openNavigation: "내비게이션 열기",
     closeNavigation: "내비게이션 닫기",
     loadingPage: "페이지 로드 중",
     explorePrefix: "탐색: ",
     illustrationSuffix: " 일러스트레이션",
     loading: {
-      site: "Starter Shifter 로드 중",
+      site: "Crediblitz 로드 중",
       signInOptions: "로그인 옵션 로드 중",
       onboardingInformation: "온보딩 정보 로드 중",
       workspace: "워크스페이스 로드 중",
@@ -41,44 +41,44 @@ export const ko: TranslationDictionary = {
 
   metadata: {
     home: {
-      title: "Starter Shifter — 당신의 비즈니스를 하나로 연결합니다",
+      title: "Crediblitz — 당신의 비즈니스를 하나로 연결합니다",
       description:
-        "이커머스, 크리에이티브 디렉션, 자동화, 연결된 운영. Starter Shifter는 비즈니스가 온라인에서 다음 장을 열 수 있도록, 필요에 맞춘 범위로 돕습니다.",
+        "이커머스, 크리에이티브 디렉션, 자동화, 연결된 운영. Crediblitz는 비즈니스가 온라인에서 다음 장을 열 수 있도록, 필요에 맞춘 범위로 돕습니다.",
     },
     about: {
-      title: "회사 소개 — Starter Shifter",
+      title: "회사 소개 — Crediblitz",
       description:
-        "리서치, 디자인, 개발, 자동화를 통해 웹사이트, 소셜 존재감, 운영을 연결하며 전 세계 비즈니스를 돕는 에이전시, Starter Shifter를 만나보세요.",
+        "리서치, 디자인, 개발, 자동화를 통해 웹사이트, 소셜 존재감, 운영을 연결하며 전 세계 비즈니스를 돕는 에이전시, Crediblitz를 만나보세요.",
     },
     faq: {
-      title: "자주 묻는 질문 — Starter Shifter",
+      title: "자주 묻는 질문 — Crediblitz",
       description:
-        "Starter Shifter의 Basic 및 Pro 플랜, 온보딩, 납품 단계, 웹사이트, 통합, 지속적 지원, 프로젝트 시작 방법에 대한 답변입니다.",
+        "Crediblitz의 Basic 및 Pro 플랜, 온보딩, 납품 단계, 웹사이트, 통합, 지속적 지원, 프로젝트 시작 방법에 대한 답변입니다.",
     },
     howWeWork: {
-      title: "우리의 방식 — Starter Shifter",
+      title: "우리의 방식 — Crediblitz",
       description:
-        "발견과 범위 설정부터 디자인, 구축, 출시, 지속적 지원까지 Starter Shifter가 사용하는 납품 단계와 온보딩 요건, 첫 리서치 인계에 대한 안내입니다.",
+        "발견과 범위 설정부터 디자인, 구축, 출시, 지속적 지원까지 Crediblitz가 사용하는 납품 단계와 온보딩 요건, 첫 리서치 인계에 대한 안내입니다.",
     },
     products: {
-      title: "제품 및 템플릿 — Starter Shifter",
+      title: "제품 및 템플릿 — Crediblitz",
       description:
-        "Starter Shifter의 웹사이트, 애플리케이션, 연결된 경험을 살펴보세요. 컨셉 미리보기는 완성된 클라이언트 작업과 별도로 표시됩니다.",
+        "Crediblitz의 웹사이트, 애플리케이션, 연결된 경험을 살펴보세요. 컨셉 미리보기는 완성된 클라이언트 작업과 별도로 표시됩니다.",
     },
     support: {
-      title: "지원 및 관리 — Starter Shifter",
+      title: "지원 및 관리 — Crediblitz",
       description:
-        "출시 후 유지보수, 지원, 지속적 개선을 Starter Shifter가 처리하는 방식과 Basic 및 Pro의 커버리지 경계를 안내합니다.",
+        "출시 후 유지보수, 지원, 지속적 개선을 Crediblitz가 처리하는 방식과 Basic 및 Pro의 커버리지 경계를 안내합니다.",
     },
-    privacy: { title: "개인정보 정보 — Starter Shifter" },
-    cookies: { title: "쿠키 정보 — Starter Shifter" },
-    terms: { title: "서비스 약관 정보 — Starter Shifter" },
-    onboardingPrivacy: { title: "온보딩 정보 — Starter Shifter" },
-    login: { title: "가입하기 | Starter Shifter" },
-    dashboard: { title: "클라이언트 워크스페이스 — Starter Shifter" },
-    dashboardPreview: { title: "워크스페이스 — Starter Shifter" },
-    onboarding: { title: "프로젝트 브리프 — Starter Shifter" },
-    onboardingPreview: { title: "온보딩 미리보기 — Starter Shifter" },
+    privacy: { title: "개인정보 정보 — Crediblitz" },
+    cookies: { title: "쿠키 정보 — Crediblitz" },
+    terms: { title: "서비스 약관 정보 — Crediblitz" },
+    onboardingPrivacy: { title: "온보딩 정보 — Crediblitz" },
+    login: { title: "가입하기 | Crediblitz" },
+    dashboard: { title: "클라이언트 워크스페이스 — Crediblitz" },
+    dashboardPreview: { title: "워크스페이스 — Crediblitz" },
+    onboarding: { title: "프로젝트 브리프 — Crediblitz" },
+    onboardingPreview: { title: "온보딩 미리보기 — Crediblitz" },
   },
 
   navigation: {
@@ -114,7 +114,7 @@ export const ko: TranslationDictionary = {
       },
     ],
     directLinks: [
-      { title: "회사 소개", description: "Starter Shifter가 누구이며 어떻게 일하는지.", href: "/about" },
+      { title: "회사 소개", description: "Crediblitz가 누구이며 어떻게 일하는지.", href: "/about" },
       { title: "가격", description: "Basic 설정과 Pro 지속 지원을 비교하세요.", href: "/#pricing" },
     ],
     cta: "시작하기",
@@ -123,7 +123,7 @@ export const ko: TranslationDictionary = {
   },
 
   footer: {
-    ariaLabel: "Starter Shifter 푸터",
+    ariaLabel: "Crediblitz 푸터",
     socialProfilesLabel: "소셜 프로필",
     policyNote: "정책 상태 및 최신 정보.",
     navigation: [
@@ -257,7 +257,7 @@ export const ko: TranslationDictionary = {
     about: {
       kicker: "우리에 대해 조금",
       titleLines: ["당신의 비즈니스가 온라인에.", "모든 것이 함께 작동합니다."],
-      intro: "우리는 Starter Shifter입니다. 웹사이트, 소셜 존재감, 워크플로가 함께 작동하도록 설계합니다.",
+      intro: "우리는 Crediblitz입니다. 웹사이트, 소셜 존재감, 워크플로가 함께 작동하도록 설계합니다.",
       benefits: [
         { title: "구축 전 명확성", description: "다음 단계에 방향을 제시하는 리서치." },
         { title: "도구가 연결됩니다", description: "지원되는 연결. 수동 단계 감소." },
@@ -388,12 +388,12 @@ export const ko: TranslationDictionary = {
 
   pages: {
     about: {
-      eyebrow: "Starter Shifter 소개",
+      eyebrow: "Crediblitz 소개",
       note: "전 세계 비즈니스와 함께 일합니다",
       titleLines: ["당신의 비즈니스.", "그 다음 장"],
       titleMark: "온라인에서.",
       lede:
-        "우리는 비즈니스가 제품과 운영을 온라인으로 옮기도록 돕는 에이전시, Starter Shifter입니다. 고객이 보는 웹사이트와 그 뒤의 도구·워크플로를 연결합니다.",
+        "우리는 비즈니스가 제품과 운영을 온라인으로 옮기도록 돕는 에이전시, Crediblitz입니다. 고객이 보는 웹사이트와 그 뒤의 도구·워크플로를 연결합니다.",
       primaryCta: "비즈니스에 대해 알려주세요",
       secondaryCta: "플랜 살펴보기",
       facts: [
@@ -507,9 +507,9 @@ export const ko: TranslationDictionary = {
           label: "플랜 및 범위",
           questions: [
             {
-              question: "Starter Shifter는 무엇인가요?",
+              question: "Crediblitz는 무엇인가요?",
               answer:
-                "Starter Shifter는 비즈니스가 제품과 운영을 온라인으로 옮기도록 돕는 에이전시입니다. 웹사이트와 이커머스 애플리케이션, 소셜 존재감, 챗봇과 자동화, 통합, 그리고 그 뒤의 시스템 전반을 다룹니다. 클라이언트는 어디에든 있을 수 있으며, 각 범위는 비즈니스에 맞춰 설계됩니다.",
+                "Crediblitz는 비즈니스가 제품과 운영을 온라인으로 옮기도록 돕는 에이전시입니다. 웹사이트와 이커머스 애플리케이션, 소셜 존재감, 챗봇과 자동화, 통합, 그리고 그 뒤의 시스템 전반을 다룹니다. 클라이언트는 어디에든 있을 수 있으며, 각 범위는 비즈니스에 맞춰 설계됩니다.",
             },
             {
               question: "Basic과 Pro의 차이는 무엇인가요?",
@@ -643,7 +643,7 @@ export const ko: TranslationDictionary = {
             {
               question: "다른 국가의 비즈니스와도 일하나요?",
               answer:
-                "네. Starter Shifter는 전 세계 비즈니스와 일합니다. 모든 시장에서 현지 법률·세금·플랫폼 커버리지를 주장하지는 않으므로, 관할 지역 고유의 요구사항은 프로젝트에 맞춰 확인됩니다.",
+                "네. Crediblitz는 전 세계 비즈니스와 일합니다. 모든 시장에서 현지 법률·세금·플랫폼 커버리지를 주장하지는 않으므로, 관할 지역 고유의 요구사항은 프로젝트에 맞춰 확인됩니다.",
             },
             {
               question: "저희 정보는 어떻게 처리하나요?",
@@ -1038,12 +1038,12 @@ export const ko: TranslationDictionary = {
       privacy: {
         title: "개인정보 정보.",
         description:
-          "Starter Shifter의 전체 개인정보처리방침은 승인을 기다리고 있습니다. 아래 정보는 현재 프로젝트 브리프 기능을 설명하며 완전한 개인정보처리방침이 아닙니다.",
+          "Crediblitz의 전체 개인정보처리방침은 승인을 기다리고 있습니다. 아래 정보는 현재 프로젝트 브리프 기능을 설명하며 완전한 개인정보처리방침이 아닙니다.",
         sections: [
           {
             heading: "프로젝트 브리프",
             paragraph:
-              "브리프는 일시 중지하고 돌아와 답변을 업데이트할 수 있도록 클라이언트 계정에 저장됩니다. 다른 클라이언트 계정과 공유되지 않습니다. 업로드된 프로젝트 파일은 워크스페이스에 저장되며 고객과 Starter Shifter가 볼 수 있습니다. 직접 업로드한 파일은 워크스페이스에서 제거할 수 있습니다.",
+              "브리프는 일시 중지하고 돌아와 답변을 업데이트할 수 있도록 클라이언트 계정에 저장됩니다. 다른 클라이언트 계정과 공유되지 않습니다. 업로드된 프로젝트 파일은 워크스페이스에 저장되며 고객과 Crediblitz가 볼 수 있습니다. 직접 업로드한 파일은 워크스페이스에서 제거할 수 있습니다.",
           },
           {
             heading: "클라이언트 계정 및 온보딩",
@@ -1117,7 +1117,7 @@ export const ko: TranslationDictionary = {
         ],
         responsibilityHeading: "정보를 관리하는 주체",
         responsibilityParagraphAfter:
-          "계정을 통해 자신의 브리프에 접근할 수 있습니다. 다른 클라이언트 계정은 접근할 수 없습니다. 포털은 계정 로그인과 정보 저장을 위해 서비스 제공업체를 사용하며, Starter Shifter가 프로젝트 정보 관리의 책임을 집니다.",
+          "계정을 통해 자신의 브리프에 접근할 수 있습니다. 다른 클라이언트 계정은 접근할 수 없습니다. 포털은 계정 로그인과 정보 저장을 위해 서비스 제공업체를 사용하며, Crediblitz가 프로젝트 정보 관리의 책임을 집니다.",
         noticeHeading: "온보딩 고지",
         keepingHeading: "정보 보관과 질문 답변",
         contactPrefix: "정보에 대한 질문이나 요청은 다음으로 문의하세요: ",
@@ -1180,7 +1180,7 @@ export const ko: TranslationDictionary = {
       storyDescription: "비즈니스에 집중할 수 있게 하는 간단한 몇 단계.",
       journeyLabel: "워크스페이스 여정",
       steps: ["계정 만들기", "비즈니스에 대해 알려주기", "다음 장 구상하기"],
-      formPanelLabel: "Starter Shifter 가입",
+      formPanelLabel: "Crediblitz 가입",
       backToWebsite: "웹사이트로 돌아가기",
       copyrightPrefix: "© ",
       accountPoliciesLabel: "계정 정책",
@@ -1225,7 +1225,7 @@ export const ko: TranslationDictionary = {
       openProfileLabel: "프로필 열기",
       yourAccount: "내 계정",
       dashboardContentLabel: "대시보드 탭 콘텐츠",
-      footerBrand: "Starter Shifter · 당신의 비즈니스를 하나로 연결합니다.",
+      footerBrand: "Crediblitz · 당신의 비즈니스를 하나로 연결합니다.",
       projectPrivacy: "프로젝트 개인정보",
       connecting: "연결 중",
       connectedWorkspace: "연결된 워크스페이스",
@@ -1497,9 +1497,9 @@ export const ko: TranslationDictionary = {
   onboarding: {
     privacyCopy: {
       purpose:
-        "Starter Shifter는 공유해 주신 정보를 비즈니스를 이해하고, 프로젝트를 준비하고, 합의한 서비스를 제공하는 데 사용합니다.",
+        "Crediblitz는 공유해 주신 정보를 비즈니스를 이해하고, 프로젝트를 준비하고, 합의한 서비스를 제공하는 데 사용합니다.",
       responsibility:
-        "프로젝트 정보는 Starter Shifter가 관리합니다. 정보를 판매하거나 브리프를 다른 비즈니스에 자체 사용 목적으로 공유하지 않습니다.",
+        "프로젝트 정보는 Crediblitz가 관리합니다. 정보를 판매하거나 브리프를 다른 비즈니스에 자체 사용 목적으로 공유하지 않습니다.",
       safeSharing:
         "비즈니스 정보와 예시만으로 충분합니다. 비밀번호, 결제 정보, 고객이나 팀에 대한 개인 정보는 포함하지 마세요.",
     },
@@ -1507,7 +1507,7 @@ export const ko: TranslationDictionary = {
       storyLabel: "다음 장은 여기서 시작됩니다",
       storyTitleLines: ["큰 아이디어.", "작은 단계."],
       storyFooterLines: ["이야기는 당신이 가져옵니다.", "연결은 저희가 돕습니다."],
-      greeting: "Starter Shifter에 오신 것을 환영합니다.",
+      greeting: "Crediblitz에 오신 것을 환영합니다.",
       greetingNamePrefix: "환영합니다, ",
       heading: "비즈니스에 대해 알아봅시다.",
       descriptionPrefix:
@@ -1522,7 +1522,7 @@ export const ko: TranslationDictionary = {
       consentBefore: "저는 ",
       consentLink: "개인정보 정보",
       consentAfter:
-        "를 읽었으며 Starter Shifter가 프로젝트 준비와 제공을 위해 제 정보를 사용하는 데 동의합니다.",
+        "를 읽었으며 Crediblitz가 프로젝트 준비와 제공을 위해 제 정보를 사용하는 데 동의합니다.",
       saving: "저장 중…",
       begin: "시작합시다",
       paused: "온보딩이 일시 중지되었습니다. 재개되면 돌아와 주세요.",
@@ -1705,7 +1705,7 @@ export const ko: TranslationDictionary = {
       signingOut: "로그아웃 중…",
       signOut: "로그아웃",
       yourProjectWorkspace: "프로젝트 워크스페이스",
-      clientPortal: "Starter Shifter 클라이언트 포털",
+      clientPortal: "Crediblitz 클라이언트 포털",
       signOutError: "로그아웃할 수 없습니다. 다시 시도해 주세요.",
       saveProgressError: "진행 상황을 저장할 수 없습니다. 다시 시도해 주세요.",
       unableToSaveProgress: "진행 상황을 저장할 수 없습니다.",
@@ -1803,7 +1803,7 @@ export const ko: TranslationDictionary = {
       "자동화 및 통합",
       "유지보수 및 성능",
     ],
-    headerLine: "Starter Shifter — 프로젝트 브리프",
+    headerLine: "Crediblitz — 프로젝트 브리프",
     nameLabel: "이름",
     emailLabel: "이메일",
     companyLabel: "회사 (선택)",
@@ -1819,7 +1819,7 @@ export const ko: TranslationDictionary = {
     openEmailDraft: "이메일 초안 열기",
     downloadBrief: "프로젝트 브리프 다운로드",
     emailDraftReady: "이메일 초안을 열 준비가 되었습니다. 이메일 앱에서 검토한 뒤 준비되면 보내세요.",
-    downloadReady: "프로젝트 브리프가 다운로드 폴더에 준비되었습니다. Starter Shifter에는 아무것도 전송되지 않았습니다.",
+    downloadReady: "프로젝트 브리프가 다운로드 폴더에 준비되었습니다. Crediblitz에는 아무것도 전송되지 않았습니다.",
     briefFields: {
       name: "이름: ",
       email: "이메일: ",
@@ -1833,7 +1833,7 @@ export const ko: TranslationDictionary = {
       disclaimer: "이 브리프는 논의의 출발점이며 합의된 범위나 견적이 아닙니다.",
     },
     emailSubjectPrefix: "프로젝트 문의 — ",
-    downloadFileName: "starter-shifter-project-brief.txt",
+    downloadFileName: "crediblitz-project-brief.txt",
   },
 
   projects: [
