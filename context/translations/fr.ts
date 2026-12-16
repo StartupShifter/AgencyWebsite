@@ -891,7 +891,7 @@ export const fr: TranslationDictionary = {
         "Explorez la collection de sites web, d'applications et d'expériences connectées.",
       visitProject: "Visiter le projet",
       collectionFootNote:
-        "Les aperçus de concept illustrent une direction ; ce ne sont pas des résultats clients ni des études de cas publiées. Nous ne publions pas de noms de clients, logos, témoignages ou métriques sans autorisation et vérification.",
+        "Écrans de boutiques que nous avons conçues et construites. Certaines ont été réalisées de bout en bout avec notre workflow d’agence ; d’autres sont des projets clients, présentés avec leur autorisation.",
     },
 
     support: {
@@ -1837,32 +1837,32 @@ export const fr: TranslationDictionary = {
 
   projects: [
     {
-      title: "Concept de boutique",
-      category: "E-commerce",
-      description: "Une mise en page de boutique illustrative avec une collection de produits et un chemin clair vers l'achat.",
-      imageAlt: "Boutique conceptuelle avec une bannière verte et des sacs du quotidien illustrés",
-      status: "Aperçu de concept",
+      title: "Chaises de bureau Crediblitz",
+      category: "Boutique Shopify",
+      description: "Une boutique de fauteuils de direction, de fauteuils exécutifs et de chaises en mesh. Chaque chaise est référencée par son code HF, avec annotations techniques, prix TTC (GST incluse) et devis en volume. Construite de bout en bout avec notre workflow d’agence.",
+      imageAlt: "Boutique Crediblitz : un fauteuil de direction gris sous un grand titre bleu DIRECTOR, avec des annotations sur le matériau, la charge maximale et le style",
+      status: "Construit avec notre workflow",
     },
     {
-      title: "Concept d'espace d'opérations",
-      category: "Application web",
-      description: "Un espace de travail illustratif qui rassemble commandes, inventaire et tâches d'expédition dans une seule vue.",
-      imageAlt: "Tableau de bord d'opérations conceptuel montrant un tableau de commandes et des panneaux de flux de travail",
-      status: "Aperçu de concept",
+      title: "T-shirts graphiques WEAVVI",
+      category: "Boutique d’impression à la demande",
+      description: "Une boutique de t-shirts ludique pour les parents de chiens et de chats, avec un raccourci « choisis ta meute » sur la page d’accueil. Chaque t-shirt est imprimé à la commande. Construite de bout en bout avec notre workflow d’agence.",
+      imageAlt: "Boutique WEAVVI sur fond lilas : le titre « For people whose best friend has four legs » à côté d’un t-shirt chat incliné",
+      status: "Construit avec notre workflow",
     },
     {
-      title: "Concept de site web créatif",
-      category: "Design web",
-      description: "Un site éditorial illustratif avec une typographie affirmée et une collection de travaux ciblée.",
-      imageAlt: "Site web créatif conceptuel avec une grande typographie et des œuvres sculpturales abstraites",
-      status: "Aperçu de concept",
+      title: "Heeman Furniture",
+      category: "Boutique Shopify",
+      description: "Une boutique Shopify pour un fabricant de meubles artisanaux : collections de canapés et de chaises, prix sur demande, et commandes en volume et professionnelles pour bureaux, hôtels et projets.",
+      imageAlt: "Boutique Heeman Furniture : un canapé en velours vert en tête de page avec le titre « Comfort that brings everyone together » et une rangée de catégories de chaises",
+      status: "Projet client",
     },
     {
-      title: "Concept de support client",
-      category: "Flux de travail IA",
-      description: "Une interface de support illustrative pour les conversations, les questions courantes et les passages à l'équipe.",
-      imageAlt: "Espace de support conceptuel avec une liste de conversations et un chat client",
-      status: "Aperçu de concept",
+      title: "Boutique WEAVVI",
+      category: "Boutique e-commerce",
+      description: "Une page d’accueil claire et illustrée pour WEAVVI, avec un badge de collection saisonnière, des messages sur la livraison et le paiement à la livraison, et des collections pour tous les parents d’animaux.",
+      imageAlt: "Boutique WEAVVI avec des animaux illustrés autour du titre « For people whose best friend has four legs » et un badge « New Drop Monsoon '26 »",
+      status: "Projet client",
     },
   ],
 

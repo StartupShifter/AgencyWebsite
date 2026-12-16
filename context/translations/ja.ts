@@ -892,7 +892,7 @@ export const ja: TranslationDictionary = {
         "ウェブサイト、アプリケーション、つながる体験のコレクションをご覧ください。",
       visitProject: "プロジェクトを見る",
       collectionFootNote:
-        "コンセプトプレビューは方向性を示すもので、クライアントの成果や公開済みの事例ではありません。許可と検証なしに、クライアント名、ロゴ、推薦の声、指標を公開することはありません。",
+        "私たちがデザイン・構築したストアの画面です。一部はエージェンシーのワークフローで最初から最後まで構築し、その他はクライアントの許可を得て掲載しているクライアント案件です。",
     },
 
     support: {
@@ -1890,32 +1890,32 @@ export const ja: TranslationDictionary = {
 
   projects: [
     {
-      title: "ストアフロントのコンセプト",
-      category: "Eコマース",
-      description: "製品コレクションとショッピングへの明確な導線を備えた、説明用のストアフロントレイアウト。",
-      imageAlt: "緑のヒーローと日常のバッグのイラストを備えたコンセプトストアフロント",
-      status: "コンセプトプレビュー",
+      title: "Crediblitz オフィスチェア",
+      category: "Shopify ストア",
+      description: "役員用、エグゼクティブ、メッシュチェアのストア。各チェアは HF コードで掲載され、仕様の注記、GST 込み価格、まとめ買い見積もりに対応。エージェンシーのワークフローで最初から最後まで構築しました。",
+      imageAlt: "Crediblitz ストア：大きな青い DIRECTOR の見出しの下にグレーの役員用チェア。素材、耐荷重、スタイルの注記付き",
+      status: "ワークフローで構築",
     },
     {
-      title: "オペレーションワークスペースのコンセプト",
-      category: "ウェブアプリケーション",
-      description: "注文、在庫、発送タスクを1つのビューにまとめる説明用のワークスペース。",
-      imageAlt: "注文テーブルとワークフローパネルを表示するコンセプトのオペレーションダッシュボード",
-      status: "コンセプトプレビュー",
+      title: "WEAVVI グラフィックTシャツ",
+      category: "プリントオンデマンドストア",
+      description: "犬と猫の飼い主のための遊び心あるTシャツストア。トップページに「パックを選ぶ」ショートカットがあります。Tシャツはすべて受注後に印刷。エージェンシーのワークフローで最初から最後まで構築しました。",
+      imageAlt: "ライラック色の背景の WEAVVI ストア：見出し「For people whose best friend has four legs」の横に傾いた猫柄Tシャツ",
+      status: "ワークフローで構築",
     },
     {
-      title: "クリエイティブウェブサイトのコンセプト",
-      category: "ウェブサイトデザイン",
-      description: "大胆なタイポグラフィと、絞り込んだ作品集を備えた説明用のエディトリアルウェブサイト。",
-      imageAlt: "大きな文字と抽象的な彫刻作品を備えたコンセプトのクリエイティブウェブサイト",
-      status: "コンセプトプレビュー",
+      title: "Heeman Furniture",
+      category: "Shopify ストア",
+      description: "ハンドメイド家具メーカーの Shopify ストア。ソファとチェアのコレクション、問い合わせ制の価格、オフィス・ホテル・プロジェクト向けの大口・法人注文に対応。",
+      imageAlt: "Heeman Furniture ストア：見出し「Comfort that brings everyone together」と緑のベルベットソファのヒーロー、チェアカテゴリの列",
+      status: "クライアント案件",
     },
     {
-      title: "カスタマーサポートのコンセプト",
-      category: "AIワークフロー",
-      description: "会話、よくある質問、チームへの引き継ぎのための説明用サポートインターフェース。",
-      imageAlt: "会話リストとカスタマーチャットを備えたコンセプトのサポートワークスペース",
-      status: "コンセプトプレビュー",
+      title: "WEAVVI ストア",
+      category: "EC ストア",
+      description: "WEAVVI の明るいイラスト入りトップページ。季節限定ドロップのバッジ、配送と代金引換の案内、あらゆるペットの飼い主向けのコレクションを掲載。",
+      imageAlt: "見出し「For people whose best friend has four legs」の周りにペットのイラストと「New Drop Monsoon '26」バッジを配した WEAVVI ストア",
+      status: "クライアント案件",
     },
   ],
 

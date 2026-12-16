@@ -891,7 +891,7 @@ export const de: TranslationDictionary = {
         "Entdecken Sie die Sammlung von Websites, Anwendungen und verbundenen Erlebnissen.",
       visitProject: "Projekt besuchen",
       collectionFootNote:
-        "Konzeptvorschauen illustrieren eine Richtung; sie sind keine Kundenergebnisse oder veröffentlichte Fallstudien. Wir veröffentlichen keine Kundennamen, Logos, Testimonials oder Kennzahlen ohne Erlaubnis und Verifizierung.",
+        "Screens aus Shops, die wir gestaltet und gebaut haben. Einige entstanden komplett mit unserem Agentur-Workflow; andere sind Kundenprojekte, gezeigt mit Erlaubnis der Kunden.",
     },
 
     support: {
@@ -1837,32 +1837,32 @@ export const de: TranslationDictionary = {
 
   projects: [
     {
-      title: "Shop-Konzept",
-      category: "E-Commerce",
-      description: "Ein illustratives Shop-Layout mit einer Produktkollektion und einem klaren Weg zum Einkauf.",
-      imageAlt: "Konzept-Shop mit grünem Hero und illustrierten Alltagstaschen",
-      status: "Konzeptvorschau",
+      title: "Crediblitz Bürostühle",
+      category: "Shopify-Shop",
+      description: "Ein Shop für Chef-, Executive- und Mesh-Stühle. Jeder Stuhl ist mit seinem HF-Code gelistet, mit Spezifikationshinweisen, Preisen inkl. GST und Mengenangeboten. Komplett mit unserem Agentur-Workflow gebaut.",
+      imageAlt: "Crediblitz-Shop: ein grauer Chefsessel unter einer großen blauen DIRECTOR-Überschrift, mit Hinweisen zu Material, Belastbarkeit und Stil",
+      status: "Mit unserem Workflow gebaut",
     },
     {
-      title: "Betriebs-Arbeitsbereich-Konzept",
-      category: "Webanwendung",
-      description: "Ein illustrativer Arbeitsbereich, der Bestellungen, Bestand und Versandaufgaben in einer Ansicht bündelt.",
-      imageAlt: "Konzept-Betriebs-Dashboard mit Bestelltabelle und Workflow-Panels",
-      status: "Konzeptvorschau",
+      title: "WEAVVI Grafik-T-Shirts",
+      category: "Print-on-Demand-Shop",
+      description: "Ein verspielter T-Shirt-Shop für Hunde- und Katzeneltern, mit einer „Wähle dein Rudel“-Abkürzung auf der Startseite. Jedes Shirt wird auf Bestellung gedruckt. Komplett mit unserem Agentur-Workflow gebaut.",
+      imageAlt: "WEAVVI-Shop auf fliederfarbenem Hintergrund: die Überschrift „For people whose best friend has four legs“ neben einem schräg gestellten Katzen-Shirt",
+      status: "Mit unserem Workflow gebaut",
     },
     {
-      title: "Kreatives Website-Konzept",
-      category: "Webdesign",
-      description: "Eine illustrative redaktionelle Website mit kräftiger Typografie und einer fokussierten Arbeitssammlung.",
-      imageAlt: "Konzept-Kreativ-Website mit großer Schrift und abstrakter skulpturaler Kunst",
-      status: "Konzeptvorschau",
+      title: "Heeman Furniture",
+      category: "Shopify-Shop",
+      description: "Ein Shopify-Shop für einen Hersteller handgefertigter Möbel: Sofa- und Stuhlkollektionen, Preise auf Anfrage sowie Mengen- und Gewerbeaufträge für Büros, Hotels und Projekte.",
+      imageAlt: "Heeman-Furniture-Shop: ein grünes Samtsofa im Hero mit der Überschrift „Comfort that brings everyone together“ und einer Reihe von Stuhlkategorien",
+      status: "Kundenprojekt",
     },
     {
-      title: "Kundensupport-Konzept",
-      category: "KI-Workflow",
-      description: "Eine illustrative Support-Oberfläche für Gespräche, häufige Fragen und Team-Übergaben.",
-      imageAlt: "Konzept-Support-Arbeitsbereich mit Gesprächsliste und Kundenchat",
-      status: "Konzeptvorschau",
+      title: "WEAVVI Shop",
+      category: "E-Commerce-Shop",
+      description: "Eine helle, illustrierte Startseite für WEAVVI, mit saisonalem Drop-Badge, Hinweisen zu Versand und Nachnahme sowie Kollektionen für alle Tiereltern.",
+      imageAlt: "WEAVVI-Shop mit illustrierten Haustieren rund um die Überschrift „For people whose best friend has four legs“ und einem Badge „New Drop Monsoon '26“",
+      status: "Kundenprojekt",
     },
   ],
 

@@ -891,7 +891,7 @@ export const pt: TranslationDictionary = {
         "Explore a coleção de sites, aplicações e experiências conectadas.",
       visitProject: "Visitar o projeto",
       collectionFootNote:
-        "As pré-visualizações de conceito ilustram uma direção; não são resultados de clientes nem estudos de caso publicados. Não publicamos nomes de clientes, logótipos, testemunhos ou métricas sem autorização e verificação.",
+        "Ecrãs de lojas que desenhámos e construímos. Algumas foram feitas de ponta a ponta com o nosso fluxo de trabalho de agência; outras são projetos de clientes, mostrados com a sua autorização.",
     },
 
     support: {
@@ -1837,32 +1837,32 @@ export const pt: TranslationDictionary = {
 
   projects: [
     {
-      title: "Conceito de loja",
-      category: "E-commerce",
-      description: "Um layout de loja ilustrativo com uma coleção de produtos e um caminho claro para a compra.",
-      imageAlt: "Loja conceptual com uma faixa verde e sacos do quotidiano ilustrados",
-      status: "Pré-visualização de conceito",
+      title: "Cadeiras de escritório Crediblitz",
+      category: "Loja Shopify",
+      description: "Uma loja de cadeiras de diretor, executivas e em mesh. Cada cadeira é listada pelo seu código HF, com notas de especificação, preços com GST incluído e orçamentos por volume. Construída de ponta a ponta com o nosso fluxo de trabalho de agência.",
+      imageAlt: "Loja Crediblitz: uma cadeira de diretor cinzenta sob um grande título azul DIRECTOR, com notas sobre material, capacidade de carga e estilo",
+      status: "Feito com o nosso fluxo",
     },
     {
-      title: "Conceito de espaço de operações",
-      category: "Aplicação web",
-      description: "Um espaço de trabalho ilustrativo que reúne encomendas, inventário e tarefas de expedição numa única vista.",
-      imageAlt: "Painel de operações conceptual a mostrar uma tabela de encomendas e painéis de fluxo de trabalho",
-      status: "Pré-visualização de conceito",
+      title: "T-shirts gráficas WEAVVI",
+      category: "Loja de impressão a pedido",
+      description: "Uma loja de t-shirts divertida para tutores de cães e gatos, com um atalho «escolhe a tua matilha» na página inicial. Cada t-shirt é impressa por encomenda. Construída de ponta a ponta com o nosso fluxo de trabalho de agência.",
+      imageAlt: "Loja WEAVVI sobre fundo lilás: o título «For people whose best friend has four legs» ao lado de uma t-shirt com gato inclinada",
+      status: "Feito com o nosso fluxo",
     },
     {
-      title: "Conceito de site criativo",
-      category: "Design de sites",
-      description: "Um site editorial ilustrativo com tipografia arrojada e uma coleção de trabalhos focada.",
-      imageAlt: "Site criativo conceptual com tipografia grande e obras escultóricas abstratas",
-      status: "Pré-visualização de conceito",
+      title: "Heeman Furniture",
+      category: "Loja Shopify",
+      description: "Uma loja Shopify para um fabricante de móveis artesanais: coleções de sofás e cadeiras, preços sob consulta e encomendas por volume e comerciais para escritórios, hotéis e projetos.",
+      imageAlt: "Loja Heeman Furniture: um sofá de veludo verde em destaque com o título «Comfort that brings everyone together» e uma fila de categorias de cadeiras",
+      status: "Projeto de cliente",
     },
     {
-      title: "Conceito de apoio ao cliente",
-      category: "Fluxo de trabalho com IA",
-      description: "Uma interface de apoio ilustrativa para conversas, perguntas comuns e transferências para a equipa.",
-      imageAlt: "Espaço de apoio conceptual com uma lista de conversas e um chat de cliente",
-      status: "Pré-visualização de conceito",
+      title: "Loja WEAVVI",
+      category: "Loja online",
+      description: "Uma página inicial clara e ilustrada para a WEAVVI, com um selo de lançamento sazonal, mensagens de envio e pagamento na entrega e coleções para todos os tutores de animais.",
+      imageAlt: "Loja WEAVVI com animais ilustrados à volta do título «For people whose best friend has four legs» e um selo «New Drop Monsoon '26»",
+      status: "Projeto de cliente",
     },
   ],
 

@@ -891,7 +891,7 @@ export const zh: TranslationDictionary = {
         "探索网站、应用与互联体验的作品集。",
       visitProject: "访问项目",
       collectionFootNote:
-        "概念预览说明一个方向；它们不是客户成果或已发布的案例研究。未经许可与核实，我们不发布客户名称、徽标、证言或指标。",
+        "以下是我们设计并搭建的店铺截图。部分店铺完全由我们的代理工作流搭建；其余为客户项目，经客户许可展示。",
     },
 
     support: {
@@ -1874,32 +1874,32 @@ export const zh: TranslationDictionary = {
 
   projects: [
     {
-      title: "店面概念",
-      category: "电商",
-      description: "带产品系列与清晰购物路径的说明性店面布局。",
-      imageAlt: "带绿色主视觉与日常包袋插图的概念店面",
-      status: "概念预览",
+      title: "Crediblitz 办公椅",
+      category: "Shopify 店铺",
+      description: "一家销售主管椅、行政椅和网布椅的店铺。每把椅子按 HF 编码展示，附规格标注、含 GST 价格和批量报价。完全由我们的代理工作流搭建。",
+      imageAlt: "Crediblitz 店铺：一把灰色主管椅位于巨大的蓝色 DIRECTOR 标题下方，标注了材质、承重和款式",
+      status: "由我们的工作流搭建",
     },
     {
-      title: "运营工作区概念",
-      category: "Web 应用",
-      description: "将订单、库存与发货任务汇集到单一视图的说明性工作区。",
-      imageAlt: "显示订单表格与工作流面板的概念运营仪表板",
-      status: "概念预览",
+      title: "WEAVVI 图案 T 恤",
+      category: "按需印制店铺",
+      description: "一家面向猫狗家长的趣味 T 恤店，首页设有“选择你的队伍”快捷入口。每件 T 恤均按订单印制。完全由我们的代理工作流搭建。",
+      imageAlt: "淡紫色背景上的 WEAVVI 店铺：标题“For people whose best friend has four legs”旁边是一件倾斜摆放的猫咪印花 T 恤",
+      status: "由我们的工作流搭建",
     },
     {
-      title: "创意网站概念",
-      category: "网站设计",
-      description: "带醒目字体与精选作品集的说明性编辑式网站。",
-      imageAlt: "带大号字体与抽象雕塑艺术品的概念创意网站",
-      status: "概念预览",
+      title: "Heeman Furniture",
+      category: "Shopify 店铺",
+      description: "为一家手工家具制造商打造的 Shopify 店铺：沙发和座椅系列、询价定价，以及面向办公室、酒店和项目的批量与贸易订单。",
+      imageAlt: "Heeman Furniture 店铺：首屏是一张绿色丝绒沙发，配标题“Comfort that brings everyone together”，下方是一排座椅分类",
+      status: "客户项目",
     },
     {
-      title: "客户支持概念",
-      category: "AI 工作流",
-      description: "用于会话、常见问题与团队接管的说明性支持界面。",
-      imageAlt: "带会话列表与客户聊天的概念支持工作区",
-      status: "概念预览",
+      title: "WEAVVI 店铺",
+      category: "电商店铺",
+      description: "为 WEAVVI 打造的明亮插画风首页，包含季节新品徽章、配送和货到付款信息，以及面向各类宠物家长的系列。",
+      imageAlt: "WEAVVI 店铺：插画宠物环绕标题“For people whose best friend has four legs”，并带有“New Drop Monsoon '26”徽章",
+      status: "客户项目",
     },
   ],
 

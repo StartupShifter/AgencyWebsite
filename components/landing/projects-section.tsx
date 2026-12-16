@@ -9,6 +9,10 @@ import { useI18n } from "@/context/i18n-context";
 import { twLanding } from "@/lib/landing-styles";
 import "./projects-section.css";
 
+function hostname(url: string) {
+  return new URL(url).hostname.replace(/^www\./, "");
+}
+
 export function ProjectsSection() {
   const { content } = useI18n();
   const projects = content.projects;
@@ -61,6 +65,7 @@ export function ProjectsSection() {
   }
 
   if (!projects.length) return null;
+  const activeProject = showcaseProjects[selected];
 
   return (
     <section ref={sectionRef} id="projects" aria-labelledby="projects-heading" className={twLanding("section-shell section-space")}>
@@ -129,7 +134,8 @@ export function ProjectsSection() {
               <Link
                 key={`${item.id}-${index}`}
                 ref={active ? activeLinkRef : null}
-                href={`/products#${item.id}`}
+                href={item.url ?? `/products#${item.id}`}
+                {...(item.url ? { target: "_blank", rel: "noopener noreferrer" } : {})}
                 className="project-slide"
                 data-offset={offset}
                 data-distance={Math.abs(offset)}
@@ -148,6 +154,17 @@ export function ProjectsSection() {
           })}
         </div>
 
+        {activeProject && (
+          <p className="project-caption" aria-live="polite">
+            <span className="project-caption-title">{activeProject.title}</span>
+            <span className="project-caption-category">{activeProject.category}</span>
+            {activeProject.url && (
+              <a href={activeProject.url} target="_blank" rel="noopener noreferrer" className="project-caption-link">
+                {hostname(activeProject.url)} <ArrowUpRight aria-hidden="true" />
+              </a>
+            )}
+          </p>
+        )}
       </div>
     </section>
   );

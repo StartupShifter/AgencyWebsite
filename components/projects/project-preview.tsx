@@ -8,7 +8,9 @@ export function ProjectPreview({ project, featured = false }: { project: Project
         <span className="size-1 rounded-full bg-muted-foreground/30" />
         <span className="size-1 rounded-full bg-muted-foreground/30" />
         <span className="size-1 rounded-full bg-muted-foreground/30" />
-        <span className="ml-2 truncate text-[9px] text-muted-foreground">{project.title}</span>
+        <span className="ml-2 truncate text-[9px] text-muted-foreground">
+          {project.url ? new URL(project.url).hostname.replace(/^www\./, "") : project.title}
+        </span>
       </div>
       <div className="relative aspect-[16/10] bg-muted">
         <Image

@@ -884,7 +884,7 @@ export const ko: TranslationDictionary = {
         "웹사이트, 애플리케이션, 연결된 경험의 컬렉션을 살펴보세요.",
       visitProject: "프로젝트 방문",
       collectionFootNote:
-        "컨셉 미리보기는 방향을 예시로 보여줍니다. 클라이언트 결과나 게시된 사례 연구가 아닙니다. 허가와 검증 없이 클라이언트 이름, 로고, 후기, 지표를 게시하지 않습니다.",
+        "저희가 디자인하고 구축한 스토어 화면입니다. 일부는 에이전시 워크플로로 처음부터 끝까지 구축했고, 나머지는 클라이언트의 허가를 받아 게시한 클라이언트 프로젝트입니다.",
     },
 
     support: {
@@ -1838,32 +1838,32 @@ export const ko: TranslationDictionary = {
 
   projects: [
     {
-      title: "스토어프론트 컨셉",
-      category: "이커머스",
-      description: "제품 컬렉션과 명확한 쇼핑 경로를 갖춘 일러스트레이션 스토어프론트 레이아웃.",
-      imageAlt: "초록색 히어로와 일상적인 가방 일러스트레이션이 있는 컨셉 스토어프론트",
-      status: "컨셉 미리보기",
+      title: "Crediblitz 사무용 의자",
+      category: "Shopify 스토어",
+      description: "임원용, 이그제큐티브, 메시 의자 스토어입니다. 모든 의자는 HF 코드로 등록되며 사양 안내, GST 포함 가격, 대량 견적을 제공합니다. 에이전시 워크플로로 처음부터 끝까지 구축했습니다.",
+      imageAlt: "Crediblitz 스토어: 큰 파란색 DIRECTOR 헤드라인 아래의 회색 임원용 의자와 소재, 하중, 스타일 안내",
+      status: "워크플로로 구축",
     },
     {
-      title: "운영 워크스페이스 컨셉",
-      category: "웹 애플리케이션",
-      description: "주문, 재고, 발송 작업을 하나의 화면으로 모은 일러스트레이션 워크스페이스.",
-      imageAlt: "주문 표와 워크플로 패널을 보여주는 컨셉 운영 대시보드",
-      status: "컨셉 미리보기",
+      title: "WEAVVI 그래픽 티셔츠",
+      category: "주문형 인쇄 스토어",
+      description: "강아지와 고양이 보호자를 위한 유쾌한 티셔츠 스토어로, 홈페이지에 '내 팩 고르기' 바로가기가 있습니다. 모든 티셔츠는 주문 후 인쇄됩니다. 에이전시 워크플로로 처음부터 끝까지 구축했습니다.",
+      imageAlt: "라일락 배경의 WEAVVI 스토어: 'For people whose best friend has four legs' 헤드라인 옆에 기울어진 고양이 프린트 티셔츠",
+      status: "워크플로로 구축",
     },
     {
-      title: "크리에이티브 웹사이트 컨셉",
-      category: "웹사이트 디자인",
-      description: "대담한 타이포그래피와 집중된 작업 컬렉션을 갖춘 일러스트레이션 에디토리얼 웹사이트.",
-      imageAlt: "큰 활자와 추상 조형 작품이 있는 컨셉 크리에이티브 웹사이트",
-      status: "컨셉 미리보기",
+      title: "Heeman Furniture",
+      category: "Shopify 스토어",
+      description: "수제 가구 제조사를 위한 Shopify 스토어: 소파와 의자 컬렉션, 문의 기반 가격, 사무실·호텔·프로젝트를 위한 대량 및 기업 주문.",
+      imageAlt: "Heeman Furniture 스토어: 'Comfort that brings everyone together' 헤드라인과 녹색 벨벳 소파 히어로, 의자 카테고리 줄",
+      status: "클라이언트 프로젝트",
     },
     {
-      title: "고객 지원 컨셉",
-      category: "AI 워크플로",
-      description: "대화, 자주 묻는 질문, 팀 인계를 위한 일러스트레이션 지원 인터페이스.",
-      imageAlt: "대화 목록과 고객 채팅이 있는 컨셉 지원 워크스페이스",
-      status: "컨셉 미리보기",
+      title: "WEAVVI 스토어",
+      category: "이커머스 스토어",
+      description: "WEAVVI를 위한 밝은 일러스트 홈페이지로, 시즌 드롭 배지, 배송 및 착불 결제 안내, 모든 반려인을 위한 컬렉션을 담았습니다.",
+      imageAlt: "'For people whose best friend has four legs' 헤드라인 주위의 반려동물 일러스트와 'New Drop Monsoon '26' 배지가 있는 WEAVVI 스토어",
+      status: "클라이언트 프로젝트",
     },
   ],
 

@@ -891,7 +891,7 @@ export const it: TranslationDictionary = {
         "Esplora la collezione di siti web, applicazioni ed esperienze connesse.",
       visitProject: "Visita il progetto",
       collectionFootNote:
-        "Le anteprime di concept illustrano una direzione; non sono risultati clienti né case study pubblicati. Non pubblichiamo nomi di clienti, loghi, testimonianze o metriche senza autorizzazione e verifica.",
+        "Schermate di negozi che abbiamo progettato e realizzato. Alcuni sono stati costruiti dall’inizio alla fine con il nostro workflow di agenzia; altri sono progetti di clienti, mostrati con il loro permesso.",
     },
 
     support: {
@@ -1892,32 +1892,32 @@ export const it: TranslationDictionary = {
 
   projects: [
     {
-      title: "Concept di negozio",
-      category: "E-commerce",
-      description: "Un layout di negozio illustrativo con una collezione di prodotti e un percorso chiaro verso lo shopping.",
-      imageAlt: "Negozio concept con una hero verde e borse di uso quotidiano illustrate",
-      status: "Anteprima del concetto",
+      title: "Sedie da ufficio Crediblitz",
+      category: "Negozio Shopify",
+      description: "Un negozio di sedie direzionali, executive e in mesh. Ogni sedia è elencata con il suo codice HF, con note tecniche, prezzi IVA (GST) inclusa e preventivi per grandi quantità. Realizzato dall’inizio alla fine con il nostro workflow di agenzia.",
+      imageAlt: "Negozio Crediblitz: una sedia direzionale grigia sotto un grande titolo blu DIRECTOR, con note su materiale, portata e stile",
+      status: "Realizzato con il nostro workflow",
     },
     {
-      title: "Concept di spazio operativo",
-      category: "Applicazione web",
-      description: "Uno spazio di lavoro illustrativo che riunisce ordini, inventario e attività di spedizione in un'unica vista.",
-      imageAlt: "Dashboard operativa concept con una tabella ordini e pannelli di flusso di lavoro",
-      status: "Anteprima del concetto",
+      title: "T-shirt grafiche WEAVVI",
+      category: "Negozio print-on-demand",
+      description: "Un negozio di t-shirt giocoso per chi ha cani e gatti, con una scorciatoia «scegli il tuo branco» in homepage. Ogni maglietta è stampata su ordinazione. Realizzato dall’inizio alla fine con il nostro workflow di agenzia.",
+      imageAlt: "Negozio WEAVVI su sfondo lilla: il titolo «For people whose best friend has four legs» accanto a una t-shirt con gatto inclinata",
+      status: "Realizzato con il nostro workflow",
     },
     {
-      title: "Concept di sito web creativo",
-      category: "Design di siti web",
-      description: "Un sito editoriale illustrativo con una tipografia decisa e una collezione di lavori mirata.",
-      imageAlt: "Sito web creativo concept con tipografia grande e opere scultoree astratte",
-      status: "Anteprima del concetto",
+      title: "Heeman Furniture",
+      category: "Negozio Shopify",
+      description: "Un negozio Shopify per un produttore di mobili artigianali: collezioni di divani e sedie, prezzi su richiesta e ordini all’ingrosso e professionali per uffici, hotel e progetti.",
+      imageAlt: "Negozio Heeman Furniture: un divano in velluto verde in apertura con il titolo «Comfort that brings everyone together» e una fila di categorie di sedie",
+      status: "Progetto cliente",
     },
     {
-      title: "Concept di assistenza clienti",
-      category: "Flusso di lavoro IA",
-      description: "Un'interfaccia di supporto illustrativa per conversazioni, domande comuni e passaggi al team.",
-      imageAlt: "Spazio di supporto concept con un elenco di conversazioni e una chat clienti",
-      status: "Anteprima del concetto",
+      title: "Negozio WEAVVI",
+      category: "Negozio e-commerce",
+      description: "Una homepage chiara e illustrata per WEAVVI, con badge per il lancio stagionale, messaggi su spedizione e pagamento alla consegna e collezioni per ogni amante degli animali.",
+      imageAlt: "Negozio WEAVVI con animali illustrati intorno al titolo «For people whose best friend has four legs» e un badge «New Drop Monsoon '26»",
+      status: "Progetto cliente",
     },
   ],
 

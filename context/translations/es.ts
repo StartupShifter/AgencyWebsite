@@ -891,7 +891,7 @@ export const es: TranslationDictionary = {
         "Explora la colección de sitios web, aplicaciones y experiencias conectadas.",
       visitProject: "Visitar proyecto",
       collectionFootNote:
-        "Las vistas previas de concepto ilustran una dirección; no son resultados de clientes ni casos de estudio publicados. No publicamos nombres de clientes, logotipos, testimonios ni métricas sin permiso y verificación.",
+        "Pantallas de tiendas que hemos diseñado y construido. Algunas se crearon de principio a fin con nuestro flujo de trabajo de agencia; otras son proyectos de clientes, mostrados con su permiso.",
     },
 
     support: {
@@ -1837,32 +1837,32 @@ export const es: TranslationDictionary = {
 
   projects: [
     {
-      title: "Concepto de tienda",
-      category: "Ecommerce",
-      description: "Una disposición de tienda ilustrativa con una colección de productos y un camino claro hacia la compra.",
-      imageAlt: "Tienda conceptual con una portada verde y bolsos cotidianos ilustrados",
-      status: "Vista previa de concepto",
+      title: "Sillas de oficina Crediblitz",
+      category: "Tienda Shopify",
+      description: "Una tienda de sillas de dirección, ejecutivas y de malla. Cada silla aparece con su código HF, con notas de especificaciones, precios con GST incluido y presupuestos por volumen. Construida de principio a fin con nuestro flujo de trabajo de agencia.",
+      imageAlt: "Tienda Crediblitz: una silla de dirección gris bajo un gran titular azul DIRECTOR, con notas de material, capacidad de carga y estilo",
+      status: "Hecho con nuestro flujo",
     },
     {
-      title: "Concepto de espacio de operaciones",
-      category: "Aplicación web",
-      description: "Un espacio de trabajo ilustrativo que reúne pedidos, inventario y tareas de envío en una sola vista.",
-      imageAlt: "Panel de operaciones conceptual que muestra una tabla de pedidos y paneles de flujo de trabajo",
-      status: "Vista previa de concepto",
+      title: "Camisetas gráficas WEAVVI",
+      category: "Tienda de impresión bajo demanda",
+      description: "Una tienda de camisetas divertida para quienes tienen perros y gatos, con un acceso rápido «elige tu manada» en la portada. Cada camiseta se imprime bajo pedido. Construida de principio a fin con nuestro flujo de trabajo de agencia.",
+      imageAlt: "Tienda WEAVVI sobre fondo lila: el titular «For people whose best friend has four legs» junto a una camiseta con estampado de gato inclinada",
+      status: "Hecho con nuestro flujo",
     },
     {
-      title: "Concepto de sitio web creativo",
-      category: "Diseño web",
-      description: "Un sitio web editorial ilustrativo con tipografía marcada y una colección enfocada de trabajos.",
-      imageAlt: "Sitio web creativo conceptual con tipografía grande y obras escultóricas abstractas",
-      status: "Vista previa de concepto",
+      title: "Heeman Furniture",
+      category: "Tienda Shopify",
+      description: "Una tienda Shopify para un fabricante de muebles artesanales: colecciones de sofás y sillas, precios por consulta y pedidos por volumen y comerciales para oficinas, hoteles y proyectos.",
+      imageAlt: "Tienda Heeman Furniture: un sofá de terciopelo verde en la portada con el titular «Comfort that brings everyone together» y una fila de categorías de sillas",
+      status: "Proyecto de cliente",
     },
     {
-      title: "Concepto de soporte al cliente",
-      category: "Flujo de trabajo con IA",
-      description: "Una interfaz de soporte ilustrativa para conversaciones, preguntas comunes y traspasos al equipo.",
-      imageAlt: "Espacio de soporte conceptual con una lista de conversaciones y un chat de cliente",
-      status: "Vista previa de concepto",
+      title: "Tienda WEAVVI",
+      category: "Tienda online",
+      description: "Una portada clara e ilustrada para WEAVVI, con insignia de lanzamiento de temporada, mensajes de envío y pago contra reembolso, y colecciones para todo tipo de amantes de las mascotas.",
+      imageAlt: "Tienda WEAVVI con mascotas ilustradas alrededor del titular «For people whose best friend has four legs» y una insignia «New Drop Monsoon '26»",
+      status: "Proyecto de cliente",
     },
   ],
 
