@@ -2101,7 +2101,7 @@ export const content = {
       description:
         "A playful tee store for dog and cat parents, with a pick-your-pack shortcut on the homepage. Every tee is printed on demand. Built end to end with our agency workflow.",
       image: "/proof-of-work/weavvi-graphic-tees.webp",
-      url: "https://preview.weavvi.com/",
+      url: "https://jobstory.online/",
       imageAlt: "WEAVVI storefront on a lilac background: the headline 'For people whose best friend has four legs' beside a tilted cat-print tee",
       status: "Built with our workflow",
     },
