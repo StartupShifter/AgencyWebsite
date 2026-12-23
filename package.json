@@ -13,6 +13,7 @@
     "test:onboarding": "bun --env-file=.env.local scripts/verify-onboarding.mjs",
     "test:onboarding-preview": "bun --env-file=.env.local scripts/verify-onboarding-preview.mjs",
     "test:questionnaires": "bun --env-file=.env.local scripts/verify-questionnaire-versions.mjs",
+    "test:seo-reports": "bun --env-file=.env.local scripts/verify-seo-reports.mjs",
     "check:shared-backend": "node ../next-app/scripts/check-shared-backend.mjs"
   },
   "dependencies": {

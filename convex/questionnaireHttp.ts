@@ -1,17 +1,9 @@
 import { ConvexError } from "convex/values";
 import { httpAction } from "./_generated/server";
 import { internal } from "./_generated/api";
+import { json, validBearerToken } from "./httpAuth";
 import type { QuestionnaireDefinition } from "../lib/onboarding/types";
 
-const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { "cache-control": "no-store" } });
-async function validToken(header: string | null) {
-  const secret = process.env.QUESTIONNAIRE_ADMIN_TOKEN;
-  if (!secret || secret.length < 32 || !header?.startsWith("Bearer ")) return false;
-  const encode = new TextEncoder();
-  const [expected, received] = await Promise.all([secret, header.slice(7)].map(value => crypto.subtle.digest("SHA-256", encode.encode(value))));
-  const a = new Uint8Array(expected), b = new Uint8Array(received);
-  return a.reduce((difference, byte, index) => difference | (byte ^ b[index]), 0) === 0;
-}
 function stringField(body: Record<string, unknown>, key: string, optional = false) {
   const value = body[key];
   if (value === undefined && optional) return undefined;
@@ -26,7 +18,7 @@ function revision(body: Record<string, unknown>) {
 
 /** Server-to-server administration only; never exposes a deployment admin key. */
 export const handle = httpAction(async (ctx, request) => {
-  if (!await validToken(request.headers.get("authorization"))) return json({ error: "Unauthorized." }, 401);
+  if (!await validBearerToken(request.headers.get("authorization"), process.env.QUESTIONNAIRE_ADMIN_TOKEN)) return json({ error: "Unauthorized." }, 401);
   if (Number(request.headers.get("content-length") ?? 0) > 800_000) return json({ error: "Request is too large." }, 413);
   try {
     const text = await request.text();

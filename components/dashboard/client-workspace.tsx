@@ -22,26 +22,34 @@ import { DashboardShell } from "./dashboard-shell";
 import { DashboardOverview } from "./dashboard-overview";
 import { BriefView, type BriefFilter } from "./project-brief";
 import { AgreementView, JourneyView, ResourcesView } from "./dashboard-details";
+import { SeoOverviewLink, SeoView } from "./seo-view";
+import { useSeoReport } from "./use-seo-report";
+import type { SeoState } from "@/lib/seo-report";
 import { useI18n } from "@/context/i18n-context";
 
 export function ClientWorkspace({
   data,
   name,
   preview = false,
+  seoSample,
 }: {
   data: WorkspaceData;
   name: string;
   preview?: boolean;
+  /** Development preview only: shown instead of the signed-in client's report. */
+  seoSample?: SeoState;
 }) {
   const { content } = useI18n();
   const params = useSearchParams();
   const router = useRouter();
+  const seo = useSeoReport(seoSample);
   const pathname = usePathname();
   const completedId = params.get("completedPhase");
   const requestedView = params.get("view");
   const view: WorkspaceView =
     requestedView === "brief" ||
     requestedView === "journey" ||
+    requestedView === "seo" ||
     requestedView === "resources" ||
     requestedView === "agreement"
       ? requestedView
@@ -128,6 +136,7 @@ export function ClientWorkspace({
               onOpenBrief={openBrief}
             />
           }
+          seoLink={<SeoOverviewLink state={seo} onOpen={() => navigate("seo")} />}
           model={model}
           data={data}
           name={displayName}
@@ -160,6 +169,7 @@ export function ClientWorkspace({
           onboardingHref={onboardingHref}
         />
       )}
+      {view === "seo" && <SeoView state={seo} />}
       {view === "resources" && (
         <ResourcesView
           model={model}

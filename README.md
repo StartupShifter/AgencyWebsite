@@ -44,3 +44,11 @@ Read [authentication setup](docs/authentication.md) and [onboarding setup and ve
 The [questionnaire review](docs/onboarding-review.md) records research, every original question’s revision, evidence verification, and the proposed satisfaction measurement plan. `docs/onboarding-questions.json` is the bootstrap reference; current live content can be exported from the admin editor.
 
 Live onboarding definitions are now managed in the separate admin dashboard at `/dashboard/questionnaires`. Published snapshots are pinned per client, so global edits affect new entrants only. Read [versioning, setup and migration](docs/onboarding-versioning.md). The JSON and source question files are bootstrap references; use the admin editor for live changes.
+
+## SEO reports
+
+The SEO agents send short reports to `POST <convex site>/seo-report` (`convex/seoHttp.ts`). The payload and the queries are defined in [`agents/seo_contract`](../../agents/seo_contract/README.md); `convex/seoValidators.ts` enforces the same limits.
+
+- Set `SEO_INGEST_TOKEN` (at least 32 random characters) on the Convex deployment, and give the same value to the SEO agents. It is not a Next.js variable.
+- A report is stored under its site slug. The client sees it only after an administrator links the site in the admin **SEO** tab.
+- `bun run test:seo-reports` checks the route, the plan rules and client isolation. It needs `bun run dev:backend` running and refuses any deployment that is not local.

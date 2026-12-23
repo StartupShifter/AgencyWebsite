@@ -7,6 +7,7 @@ import {
   ArrowUpRight,
   Bell,
   BookOpen,
+  ChartNoAxesCombined,
   ChevronDown,
   CircleHelp,
   CreditCard,
@@ -36,6 +37,7 @@ const navigation = [
   { id: "overview", icon: LayoutGrid },
   { id: "brief", icon: BookOpen },
   { id: "journey", icon: Route },
+  { id: "seo", icon: ChartNoAxesCombined },
   { id: "resources", icon: FolderOpen },
   { id: "agreement", icon: CreditCard },
 ] as const;

@@ -271,6 +271,7 @@ export const clientDetailValidator = v.object({
       updatedAt: v.number(),
       submittedAt: v.union(v.number(), v.null()),
       privacyVersion: v.string(),
+      agencyAnswers: v.record(v.string(), v.number()),
     }),
   ),
   engagement: v.union(

@@ -36,6 +36,20 @@ function requireLocalFixtures() {
   if (!["localhost", "127.0.0.1"].includes(new URL(process.env.SITE_URL ?? "https://invalid.test").hostname)) throw new ConvexError("Questionnaire fixtures are local-only.");
 }
 
+/** Remove the sites and reports that scripts/verify-seo-reports.mjs created. */
+export const cleanupSeoFixture = internalMutation({
+  args: { slug: v.string() }, returns: v.null(),
+  handler: async (ctx, { slug }) => {
+    requireLocalFixtures();
+    if (!/^seo-smoke-[a-f0-9]+$/.test(slug)) throw new ConvexError("Only an SEO smoke-test site may be removed.");
+    const reports = await ctx.db.query("seoReports").withIndex("by_slug_generatedAt", q => q.eq("slug", slug)).take(100);
+    for (const report of reports) await ctx.db.delete(report._id);
+    const site = await ctx.db.query("seoSites").withIndex("by_slug", q => q.eq("slug", slug)).unique();
+    if (site) await ctx.db.delete(site._id);
+    return null;
+  },
+});
+
 /** Remove only private versions authored by a disposable browser-QA administrator. */
 export const cleanupBrowserFixtureVersions = internalMutation({
   args: { actor: v.string() }, returns: v.null(),

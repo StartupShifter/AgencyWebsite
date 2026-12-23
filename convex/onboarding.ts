@@ -28,6 +28,15 @@ function privacySettings() {
   // Custom notices still need a revision, and the agency can explicitly pause collection.
   return { approved: process.env.ONBOARDING_PRIVACY_APPROVED !== "false" && Boolean(text && version), text, contact, retention, version };
 }
+function stableJson(value: unknown): string {
+  if (Array.isArray(value)) return `[${value.map(stableJson).join(",")}]`;
+  if (value && typeof value === "object") return `{${Object.keys(value).sort().map(key => `${JSON.stringify(key)}:${stableJson((value as Record<string, unknown>)[key])}`).join(",")}}`;
+  return JSON.stringify(value) ?? "null";
+}
+function sameAnswer(a: Doc<"onboarding">["answers"][string] | undefined, b: Doc<"onboarding">["answers"][string] | undefined) {
+  if (!a || !b) return !a && !b;
+  return a.state === b.state && (a.detail ?? "") === (b.detail ?? "") && (a.priority ?? "") === (b.priority ?? "") && stableJson(a.value) === stableJson(b.value);
+}
 export const getPrivacySettings = query({
   args: {},
   returns: v.object({ approved: v.boolean(), text: v.string(), contact: v.string(), retention: v.string(), version: v.string() }),
@@ -146,7 +155,11 @@ export const saveDraft = mutation({
     validateDraftInput(args, questionnaire.definition);
     const draftArgs = { answers: args.answers, extraModules: args.extraModules, currentPage: args.currentPage, privacyVersion: args.privacyVersion };
     const updatedAt = Date.now();
-    const value = { ...draftArgs, currentQuestion: args.currentQuestion ?? null, extraModules: [...new Set(args.extraModules)], authUserId: user._id, version: questionnaire.version, status: existing?.status === "submitted" && existing.version === questionnaire.version && existing.privacyVersion === args.privacyVersion && JSON.stringify(existing.answers) === JSON.stringify(args.answers) && JSON.stringify(existing.extraModules) === JSON.stringify(args.extraModules) ? "submitted" as const : "draft" as const, updatedAt };
+    // Keep the agency's "supplied by us" mark only on answers the client has left unchanged.
+    const agencyAnswers = existing?.agencyAnswers
+      ? Object.fromEntries(Object.entries(existing.agencyAnswers).filter(([id]) => sameAnswer(existing.answers[id], args.answers[id])))
+      : undefined;
+    const value = { ...draftArgs, ...(agencyAnswers ? { agencyAnswers } : {}), currentQuestion: args.currentQuestion ?? null, extraModules: [...new Set(args.extraModules)], authUserId: user._id, version: questionnaire.version, status: existing?.status === "submitted" && existing.version === questionnaire.version && existing.privacyVersion === args.privacyVersion && JSON.stringify(existing.answers) === JSON.stringify(args.answers) && JSON.stringify(existing.extraModules) === JSON.stringify(args.extraModules) ? "submitted" as const : "draft" as const, updatedAt };
     if (existing) await ctx.db.patch(existing._id, value);
     else {
       await ctx.db.insert("onboarding", value);

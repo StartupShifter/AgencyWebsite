@@ -4,7 +4,7 @@ import { questionValidator } from "./questionnaireValidators";
 import { mutation, query, type MutationCtx, type QueryCtx } from "./_generated/server";
 import { authComponent } from "./auth";
 import { isAdminEmail } from "./admin";
-import { resolveQuestionnaire, questionnaireView, requireAssignedVersion } from "./questionnaireStore";
+import { ensureAssignment, resolveQuestionnaire, questionnaireView, requireAssignedVersion } from "./questionnaireStore";
 import type { Doc } from "./_generated/dataModel";
 import {
   answerValidator,
@@ -23,7 +23,7 @@ import { DEFAULT_DELIVERY_STAGES } from "../lib/onboarding/delivery";
 
 type AdminCtx = QueryCtx | MutationCtx;
 
-async function getClientUser(ctx: AdminCtx, authUserId: string) {
+export async function getClientUser(ctx: AdminCtx, authUserId: string) {
   try {
     return await authComponent.getAnyUserById(ctx, authUserId);
   } catch {
@@ -32,7 +32,7 @@ async function getClientUser(ctx: AdminCtx, authUserId: string) {
   }
 }
 
-async function requireAdmin(ctx: AdminCtx) {
+export async function requireAdmin(ctx: AdminCtx) {
   const user = await authComponent.safeGetAuthUser(ctx);
   if (!user || !isAdminEmail(user.email)) {
     throw new ConvexError("Administrator access is required.");
@@ -454,6 +454,7 @@ async function clientDetail(ctx: QueryCtx | MutationCtx, authUserId: string) {
           updatedAt: draft.updatedAt,
           submittedAt: draft.submittedAt ?? null,
           privacyVersion: draft.privacyVersion,
+          agencyAnswers: draft.agencyAnswers ?? {},
         }
       : null,
     engagement: engagement
@@ -535,6 +536,8 @@ async function clientDetail(ctx: QueryCtx | MutationCtx, authUserId: string) {
         (project?.name !== "Your project" ? project?.name : "") ||
         answeredText(answers, "P01.2") ||
         answeredText(answers, "P01.1") ||
+        user?.name ||
+        user?.email ||
         "Unnamed client",
       contactName: summary?.contactName || "",
       contactEmail: summary?.contactEmail || "",
@@ -570,7 +573,7 @@ export const list = query({
   returns: v.array(clientListRowValidator),
   handler: async (ctx) => {
     await requireAdmin(ctx);
-    const [drafts, engagements, projects, documents, stages, activity] =
+    const [drafts, engagements, projects, documents, stages, activity, assignments, admins] =
       await Promise.all([
         ctx.db.query("onboarding").collect(),
         ctx.db.query("engagements").collect(),
@@ -578,7 +581,10 @@ export const list = query({
         ctx.db.query("documents").collect(),
         ctx.db.query("projectStages").collect(),
         ctx.db.query("projectActivity").collect(),
+        ctx.db.query("questionnaireAssignments").collect(),
+        ctx.db.query("adminAccounts").collect(),
       ]);
+    const adminIds = new Set(admins.map((item) => item.authUserId));
 
     const authUserIds = [
       ...new Set([
@@ -588,12 +594,23 @@ export const list = query({
         ...documents.map((item) => item.authUserId),
         ...stages.map((item) => item.authUserId),
         ...activity.map((item) => item.authUserId),
+        // Clients who opened the portal but have not saved an answer yet.
+        ...assignments
+          .filter((item) => item.ownerKind === "client" && !adminIds.has(item.ownerId))
+          .map((item) => item.ownerId),
       ]),
     ];
 
+    const recordOwners = new Set(
+      [drafts, engagements, projects, documents, stages, activity].flatMap((table) =>
+        table.map((item) => item.authUserId),
+      ),
+    );
     const rows = await Promise.all(
       authUserIds.map(async (authUserId) => {
         const user = await getClientUser(ctx, authUserId);
+        // An assignment alone is not worth listing once its account is gone.
+        if (!user && !recordOwners.has(authUserId)) return null;
         const draft = drafts.find((item) => item.authUserId === authUserId) ?? null;
         const engagement =
           engagements.find((item) => item.authUserId === authUserId) ?? null;
@@ -605,19 +622,23 @@ export const list = query({
         const clientDocuments = documents.filter(
           (item) => item.authUserId === authUserId,
         );
-        const questionnaire = draft ? await resolveQuestionnaire(ctx, "client", authUserId, draft.version) : null;
-        const summary = draft
+        const questionnaire = await resolveQuestionnaire(ctx, "client", authUserId, draft?.version).catch(() => null);
+        const summary = draft && questionnaire
           ? getClientSummary({
-              definition: questionnaire!.definition,
+              definition: questionnaire.definition,
               answers: draft.answers,
               extraModules: draft.extraModules,
               status: draft.status,
               submittedAt: draft.submittedAt,
             })
           : null;
-        const openItems = draft
-          ? createQuestionnaire(questionnaire!.definition).getOpenItems(draft.answers, draft.extraModules)
+        const openItems = draft && questionnaire
+          ? createQuestionnaire(questionnaire.definition).getOpenItems(draft.answers, draft.extraModules)
           : [];
+        // A client without a brief still has a full questionnaire to complete.
+        const briefProgress = summary?.progress ?? (questionnaire
+          ? getGuidedProgress(getGuidedSteps(createQuestionnaire(questionnaire.definition).getPages({}, []), {}), {}, true)
+          : { completed: 0, total: 0, percent: 0 });
         const pending = pendingPrerequisites(user, engagement, draft);
         const checks = completenessChecks({
           user,
@@ -656,6 +677,8 @@ export const list = query({
             (project?.name !== "Your project" ? project?.name : "") ||
             answeredText(draft?.answers ?? {}, "P01.2") ||
             answeredText(draft?.answers ?? {}, "P01.1") ||
+            user?.name ||
+            user?.email ||
             "Unnamed client",
           contactName: summary?.contactName ?? "",
           contactEmail: summary?.contactEmail ?? "",
@@ -670,9 +693,9 @@ export const list = query({
           recurringFee: engagement?.recurringFee ?? null,
           selectedModules: summary?.selectedModules ?? [],
           selectedWork: summary?.selectedWork ?? [],
-          completedQuestions: summary?.progress.completed ?? 0,
-          totalQuestions: summary?.progress.total ?? 0,
-          briefProgressPercent: summary?.progress.percent ?? 0,
+          completedQuestions: briefProgress.completed,
+          totalQuestions: briefProgress.total,
+          briefProgressPercent: briefProgress.percent,
           openItemCount: openItems.length,
           pendingCount: pending.length,
           projectStatus: project?.status ?? null,
@@ -697,7 +720,9 @@ export const list = query({
       }),
     );
 
-    return rows.sort((a, b) => b.updatedAt - a.updatedAt);
+    return rows
+      .filter((row) => row !== null)
+      .sort((a, b) => b.updatedAt - a.updatedAt);
   },
 });
 
@@ -792,8 +817,13 @@ export const updateAnswer = mutation({
       .query("onboarding")
       .withIndex("by_authUserId", (q) => q.eq("authUserId", args.authUserId))
       .unique();
-    if (!draft) throw new ConvexError("This client has not started a brief yet.");
-    const questionnaire = await resolveQuestionnaire(ctx, "client", args.authUserId, draft.version);
+    if (!draft && !(await getClientUser(ctx, args.authUserId))) {
+      throw new ConvexError("This client account no longer exists.");
+    }
+    // Pin the version before writing so an admin-started brief matches what the client will see.
+    const questionnaire = draft
+      ? await resolveQuestionnaire(ctx, "client", args.authUserId, draft.version)
+      : await ensureAssignment(ctx, "client", args.authUserId);
     requireAssignedVersion(questionnaire.version, args.questionnaireVersion);
     const question = questionnaire.definition.pages.flatMap(page => page.questions).find(question => question.id === args.questionId);
     if (!question) throw new ConvexError("Unknown onboarding question.");
@@ -806,10 +836,28 @@ export const updateAnswer = mutation({
       throw new ConvexError("Keep each answer under 6,000 characters.");
     }
     const now = Date.now();
-    await ctx.db.patch(draft._id, {
-      answers: { ...draft.answers, [args.questionId]: args.answer },
-      updatedAt: now,
-    });
+    if (draft) {
+      await ctx.db.patch(draft._id, {
+        answers: { ...draft.answers, [args.questionId]: args.answer },
+        agencyAnswers: { ...draft.agencyAnswers, [args.questionId]: now },
+        updatedAt: now,
+      });
+    } else {
+      // The client has not opened onboarding yet. Privacy consent still comes from
+      // them: an empty privacy version makes their wizard ask for it.
+      await ctx.db.insert("onboarding", {
+        authUserId: args.authUserId,
+        version: questionnaire.version,
+        answers: { [args.questionId]: args.answer },
+        agencyAnswers: { [args.questionId]: now },
+        extraModules: [],
+        currentPage: questionnaire.definition.pages[0]?.id ?? "P01",
+        currentQuestion: null,
+        status: "draft",
+        updatedAt: now,
+        privacyVersion: "",
+      });
+    }
     await logActivity(ctx, {
       authUserId: args.authUserId,
       type: "brief",

@@ -2,6 +2,7 @@ import { defineSchema, defineTable } from "convex/server";
 import { v } from "convex/values";
 import { definitionValidator } from "./questionnaireValidators";
 import { answerValidator, answersValidator, engagementValidator } from "./onboardingValidators";
+import { seoReportTableValidator, seoSiteTableValidator } from "./seoValidators";
 import {
   activityValidator,
   documentValidator,
@@ -52,6 +53,8 @@ export default defineSchema({
     updatedAt: v.number(),
     submittedAt: v.optional(v.number()),
     privacyVersion: v.string(),
+    /** Question ID → time an administrator last supplied that answer. Cleared when the client changes it. */
+    agencyAnswers: v.optional(v.record(v.string(), v.number())),
   }).index("by_authUserId", ["authUserId"]),
   onboardingPreviewDrafts: defineTable({
     sessionId: v.string(),
@@ -77,6 +80,15 @@ export default defineSchema({
     .index("by_authUserId", ["authUserId"])
     .index("by_authUserId_uploadedAt", ["authUserId", "uploadedAt"])
     .index("by_storageId", ["storageId"]),
+  /** One row per client site that has sent an SEO report. Linked to an account by an administrator. */
+  seoSites: defineTable(seoSiteTableValidator)
+    .index("by_slug", ["slug"])
+    .index("by_authUserId", ["authUserId"]),
+  seoReports: defineTable(seoReportTableValidator)
+    .index("by_slug_generatedAt", ["slug", "generatedAt"])
+    .index("by_slug_reportId", ["slug", "reportId"])
+    .index("by_slug_source_generatedAt", ["slug", "source", "generatedAt"])
+    .index("by_slug_visible_source_generatedAt", ["slug", "visible", "source", "generatedAt"]),
   uploadIntents: defineTable({
     token: v.string(),
     authUserId: v.string(),
