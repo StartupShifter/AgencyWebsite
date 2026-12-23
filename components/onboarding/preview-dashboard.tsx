@@ -8,6 +8,7 @@ import { useSessionId } from "convex-helpers/react/sessions";
 import { api } from "@/convex/_generated/api";
 import { ClientWorkspace } from "@/components/dashboard/client-workspace";
 import { getSeoSample } from "@/components/dashboard/seo-preview-data";
+import { getEmailSample } from "@/components/dashboard/email-preview-data";
 import { DashboardLoading } from "@/components/dashboard/dashboard-shell";
 import { answerText, type WorkspaceData } from "@/lib/onboarding/dashboard";
 import { DEFAULT_DEFINITION } from "@/lib/onboarding/default-definition";
@@ -23,11 +24,14 @@ export function PreviewDashboard() {
 function PreviewContent() {
   const params = useSearchParams();
   // The SEO view uses sample reports and works without a backend: ?view=seo&seo=premium|busy|one-time|resolved|empty|loading|error
-  if (params.get("view") === "seo" || params.has("seo")) return <SamplePreviewDashboard seo={params.get("seo")} />;
+  // The email view does the same: ?view=email&email=premium|one-time|empty|loading|error
+  if (["seo", "email"].some((name) => params.get("view") === name || params.has(name))) {
+    return <SamplePreviewDashboard seo={params.get("seo")} email={params.get("email")} />;
+  }
   return <PreviewSessionProvider><SavedPreviewDashboard /></PreviewSessionProvider>;
 }
 
-function SamplePreviewDashboard({ seo }: { seo: string | null }) {
+function SamplePreviewDashboard({ seo, email }: { seo: string | null; email: string | null }) {
   const { content } = useI18n();
   const data: WorkspaceData = {
     draft: null,
@@ -40,7 +44,7 @@ function SamplePreviewDashboard({ seo }: { seo: string | null }) {
     activityLog: [],
     documents: [],
   };
-  return <ClientWorkspace preview name="" data={data} seoSample={getSeoSample(seo)} />;
+  return <ClientWorkspace preview name="" data={data} seoSample={getSeoSample(seo)} emailSample={getEmailSample(email)} />;
 }
 
 function SavedPreviewDashboard() {

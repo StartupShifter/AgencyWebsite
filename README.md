@@ -52,3 +52,4 @@ The SEO agents send short reports to `POST <convex site>/seo-report` (`convex/se
 - Set `SEO_INGEST_TOKEN` (at least 32 random characters) on the Convex deployment, and give the same value to the SEO agents. It is not a Next.js variable.
 - A report is stored under its site slug. The client sees it only after an administrator links the site in the admin **SEO** tab.
 - `bun run test:seo-reports` checks the route, the plan rules and client isolation. It needs `bun run dev:backend` running and refuses any deployment that is not local.
+- `bun run test:email-dashboard` does the same for the email routes, approvals and change requests, with the documents in `agents/email_contract/examples`. `bun scripts/check-email-graph.ts` and `bun scripts/check-email-view.ts` need no backend. Preview: `/dashboard/preview?view=email&email=premium` (or `one-time`, `empty`, `loading`, `error`).

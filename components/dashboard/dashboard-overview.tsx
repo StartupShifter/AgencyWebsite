@@ -74,7 +74,7 @@ export function ProgressRing({ percent }: { percent: number }) {
 
 export function DashboardOverview({
   phasePanel,
-  seoLink,
+  reportLinks,
   model,
   data,
   name,
@@ -85,7 +85,7 @@ export function DashboardOverview({
   onFollowups,
 }: {
   phasePanel: ReactNode;
-  seoLink: ReactNode;
+  reportLinks: ReactNode;
   model: DashboardModel;
   data: WorkspaceData;
   name: string;
@@ -297,7 +297,7 @@ export function DashboardOverview({
           </p>
         </button>
       </div>
-      {seoLink}
+      {reportLinks}
       <div className="grid gap-5 xl:grid-cols-[minmax(0,1.7fr)_minmax(280px,1fr)]">
         <div className="space-y-5">
           <section className={panelClass}>

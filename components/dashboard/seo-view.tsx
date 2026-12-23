@@ -35,21 +35,21 @@ import {
 import { ViewHeading } from "./dashboard-details";
 import { panelClass } from "./dashboard-overview";
 
-const headingClass = "text-base font-medium tracking-[-.4px]";
-const mutedClass = "text-xs leading-relaxed text-[var(--workspace-muted)]";
-const statusStyles = {
+export const headingClass = "text-base font-medium tracking-[-.4px]";
+export const mutedClass = "text-xs leading-relaxed text-[var(--workspace-muted)]";
+export const statusStyles = {
   good: "bg-[var(--workspace-tint)] text-[var(--commerce-deep)]",
   attention: "bg-[var(--workspace-warning-surface)] text-[var(--workspace-warning)]",
   action: "bg-red-50 text-red-800",
 };
-const toneStyles = {
+export const toneStyles = {
   better: "text-[var(--commerce-green)]",
   worse: "text-[var(--workspace-warning)]",
   neutral: "text-[var(--workspace-muted)]",
 };
 
 /** Text written by the agency's report, which is always English. */
-function ReportText({ children }: { children: string }) {
+export function ReportText({ children }: { children: string }) {
   return (
     <bdi lang="en">{children}</bdi>
   );

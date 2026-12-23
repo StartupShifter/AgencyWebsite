@@ -85,12 +85,14 @@ export const seoReportTableValidator = v.object({
 type SeoClient = Infer<typeof seoClientValidator>;
 type SeoIngestReport = Infer<typeof seoIngestReportValidator>;
 
+// The checks below are shared with emailValidators.ts.
+
 /** Messages name the field and the rule, never the received value. */
-function fail(message: string): never {
+export function fail(message: string): never {
   throw new ConvexError(message);
 }
 
-function object(value: unknown, path: string, required: string[], optional: string[] = []) {
+export function object(value: unknown, path: string, required: string[], optional: string[] = []) {
   if (!value || typeof value !== "object" || Array.isArray(value)) fail(`${path} must be an object.`);
   const record = value as Record<string, unknown>;
   for (const key of Object.keys(record)) {
@@ -101,7 +103,7 @@ function object(value: unknown, path: string, required: string[], optional: stri
   for (const key of required) if (record[key] === undefined) fail(`${path}.${key} is required.`);
   return record;
 }
-function text(value: unknown, path: string, max: number, allowEmpty = false) {
+export function text(value: unknown, path: string, max: number, allowEmpty = false) {
   if (typeof value !== "string") fail(`${path} must be text.`);
   const trimmed = (value as string).trim();
   if (!trimmed && !allowEmpty) fail(`${path} must not be empty.`);
@@ -109,27 +111,27 @@ function text(value: unknown, path: string, max: number, allowEmpty = false) {
   if ([...trimmed].length > max) fail(`${path} is longer than ${max} characters.`);
   return trimmed;
 }
-const optionalText = (value: unknown, path: string, max: number) =>
+export const optionalText = (value: unknown, path: string, max: number) =>
   value === undefined ? undefined : text(value, path, max, true) || undefined;
-function oneOf<const T extends string>(value: unknown, path: string, options: readonly T[]) {
+export function oneOf<const T extends string>(value: unknown, path: string, options: readonly T[]) {
   const match = options.find(option => option === value);
   return match ?? fail(`${path} must be one of: ${options.join(", ")}.`);
 }
-function number(value: unknown, path: string) {
+export function number(value: unknown, path: string) {
   if (typeof value !== "number" || !Number.isFinite(value)) fail(`${path} must be a number.`);
   return value as number;
 }
-function count(value: unknown, path: string) {
+export function count(value: unknown, path: string) {
   if (!Number.isSafeInteger(value) || (value as number) < 0) fail(`${path} must be a whole number, 0 or more.`);
   return value as number;
 }
-function list<T>(value: unknown, path: string, max: number, item: (value: unknown, path: string) => T) {
+export function list<T>(value: unknown, path: string, max: number, item: (value: unknown, path: string) => T) {
   if (!Array.isArray(value)) fail(`${path} must be a list.`);
   const items = value as unknown[];
   if (items.length > max) fail(`${path} has more than ${max} entries.`);
   return items.map((entry, index) => item(entry, `${path}[${index}]`));
 }
-function optionalDay(value: unknown, path: string) {
+export function optionalDay(value: unknown, path: string) {
   if (value === undefined) return undefined;
   const day = typeof value === "string" ? value.trim() : "";
   const date = new Date(`${day}T00:00:00Z`);
@@ -139,7 +141,7 @@ function optionalDay(value: unknown, path: string) {
   return day;
 }
 /** Convex treats an absent key and `undefined` alike, but absent keys keep the stored rows clean. */
-function compact<T extends object>(value: T) {
+export function compact<T extends object>(value: T) {
   return Object.fromEntries(Object.entries(value).filter(([, entry]) => entry !== undefined)) as T;
 }
 

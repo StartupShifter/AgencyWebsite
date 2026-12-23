@@ -2,6 +2,12 @@ import { defineSchema, defineTable } from "convex/server";
 import { v } from "convex/values";
 import { definitionValidator } from "./questionnaireValidators";
 import { answerValidator, answersValidator, engagementValidator } from "./onboardingValidators";
+import {
+  emailApprovalTableValidator,
+  emailReportTableValidator,
+  emailRequestTableValidator,
+  emailWorkflowsTableValidator,
+} from "./emailValidators";
 import { seoReportTableValidator, seoSiteTableValidator } from "./seoValidators";
 import {
   activityValidator,
@@ -80,7 +86,7 @@ export default defineSchema({
     .index("by_authUserId", ["authUserId"])
     .index("by_authUserId_uploadedAt", ["authUserId", "uploadedAt"])
     .index("by_storageId", ["storageId"]),
-  /** One row per client site that has sent an SEO report. Linked to an account by an administrator. */
+  /** One row per client site that has sent an SEO or email report. Linked to an account by an administrator. */
   seoSites: defineTable(seoSiteTableValidator)
     .index("by_slug", ["slug"])
     .index("by_authUserId", ["authUserId"]),
@@ -89,6 +95,16 @@ export default defineSchema({
     .index("by_slug_reportId", ["slug", "reportId"])
     .index("by_slug_source_generatedAt", ["slug", "source", "generatedAt"])
     .index("by_slug_visible_source_generatedAt", ["slug", "visible", "source", "generatedAt"]),
+  emailReports: defineTable(emailReportTableValidator)
+    .index("by_slug_generatedAt", ["slug", "generatedAt"])
+    .index("by_slug_reportId", ["slug", "reportId"])
+    .index("by_slug_visible_source_generatedAt", ["slug", "visible", "source", "generatedAt"]),
+  /** The current email flows, one row per site. */
+  emailWorkflows: defineTable(emailWorkflowsTableValidator).index("by_slug", ["slug"]),
+  emailRequests: defineTable(emailRequestTableValidator)
+    .index("by_slug", ["slug"])
+    .index("by_slug_status", ["slug", "status"]),
+  emailApprovals: defineTable(emailApprovalTableValidator).index("by_slug", ["slug"]),
   uploadIntents: defineTable({
     token: v.string(),
     authUserId: v.string(),

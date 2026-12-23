@@ -13,6 +13,7 @@ import {
   CreditCard,
   FolderOpen,
   LayoutGrid,
+  Mail,
   LogOut,
   Menu,
   Route,
@@ -38,6 +39,7 @@ const navigation = [
   { id: "brief", icon: BookOpen },
   { id: "journey", icon: Route },
   { id: "seo", icon: ChartNoAxesCombined },
+  { id: "email", icon: Mail },
   { id: "resources", icon: FolderOpen },
   { id: "agreement", icon: CreditCard },
 ] as const;

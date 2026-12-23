@@ -24,7 +24,10 @@ import { BriefView, type BriefFilter } from "./project-brief";
 import { AgreementView, JourneyView, ResourcesView } from "./dashboard-details";
 import { SeoOverviewLink, SeoView } from "./seo-view";
 import { useSeoReport } from "./use-seo-report";
+import { EmailOverviewLink, EmailView } from "./email-view";
+import { useEmail } from "./use-email";
 import type { SeoState } from "@/lib/seo-report";
+import type { EmailState } from "@/lib/email-report";
 import { useI18n } from "@/context/i18n-context";
 
 export function ClientWorkspace({
@@ -32,17 +35,20 @@ export function ClientWorkspace({
   name,
   preview = false,
   seoSample,
+  emailSample,
 }: {
   data: WorkspaceData;
   name: string;
   preview?: boolean;
   /** Development preview only: shown instead of the signed-in client's report. */
   seoSample?: SeoState;
+  emailSample?: EmailState;
 }) {
   const { content } = useI18n();
   const params = useSearchParams();
   const router = useRouter();
   const seo = useSeoReport(seoSample);
+  const email = useEmail(emailSample);
   const pathname = usePathname();
   const completedId = params.get("completedPhase");
   const requestedView = params.get("view");
@@ -50,6 +56,7 @@ export function ClientWorkspace({
     requestedView === "brief" ||
     requestedView === "journey" ||
     requestedView === "seo" ||
+    requestedView === "email" ||
     requestedView === "resources" ||
     requestedView === "agreement"
       ? requestedView
@@ -136,7 +143,12 @@ export function ClientWorkspace({
               onOpenBrief={openBrief}
             />
           }
-          seoLink={<SeoOverviewLink state={seo} onOpen={() => navigate("seo")} />}
+          reportLinks={
+            <>
+              <SeoOverviewLink state={seo} onOpen={() => navigate("seo")} />
+              <EmailOverviewLink state={email.state} onOpen={() => navigate("email")} />
+            </>
+          }
           model={model}
           data={data}
           name={displayName}
@@ -170,6 +182,7 @@ export function ClientWorkspace({
         />
       )}
       {view === "seo" && <SeoView state={seo} />}
+      {view === "email" && <EmailView {...email} />}
       {view === "resources" && (
         <ResourcesView
           model={model}
