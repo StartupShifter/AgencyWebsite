@@ -1,22 +1,26 @@
 "use client";
 
 import { useEffect, useMemo, useRef, useState } from "react";
-import { CircleHelp, Clock3, Flag, Mail, Zap } from "lucide-react";
+import { ChartNoAxesColumn, CircleHelp, Clock3, Flag, ImagePlus, Mail, Pin, ThumbsUp, Zap } from "lucide-react";
 import { cn } from "cn";
-import { placeGraph, planGraph, MAX_CARD, type GraphEdge, type GraphNode } from "@/lib/email-graph";
+import { placeGraph, planGraph, MAX_CARD, type GraphEdge, type GraphNode, type PinterestNode } from "@/lib/email-graph";
 
 // Kept identical in the client and admin apps (scripts/check-shared-backend.mjs). Colors come from tokens both apps define.
 
-type StepType = GraphNode["type"];
-type Step = GraphNode & { title: string };
-export const STEP_TYPES: StepType[] = ["trigger", "wait", "condition", "email", "exit"];
+type StepType = (GraphNode | PinterestNode)["type"];
+type Step = { id: string; type: StepType; title: string };
+const STEP_TYPES: StepType[] = ["trigger", "make", "condition", "approval", "wait", "email", "publish", "results", "exit"];
 
 const steps: Record<StepType, { icon: typeof Mail; card: string; badge: string }> = {
   trigger: { icon: Zap, card: "rounded-xl border-primary bg-primary text-primary-foreground hover:bg-primary/90", badge: "bg-white/20 text-primary-foreground" },
   wait: { icon: Clock3, card: "rounded-xl border-dashed border-foreground/30 bg-muted text-foreground hover:border-foreground/60", badge: "bg-card text-muted-foreground" },
   condition: { icon: CircleHelp, card: "rounded-xl border-amber-300 bg-amber-50 text-amber-950 hover:border-amber-500 dark:border-amber-500/50 dark:bg-amber-500/10 dark:text-amber-100", badge: "bg-amber-200/70 text-amber-900 dark:bg-amber-500/20 dark:text-amber-200" },
   email: { icon: Mail, card: "rounded-xl border-foreground/25 bg-card text-foreground shadow-sm hover:border-foreground/60", badge: "bg-primary/10 text-primary" },
-  exit: { icon: Flag, card: "rounded-3xl border-transparent bg-muted text-muted-foreground hover:border-foreground/30", badge: "bg-card text-muted-foreground" },
+  make: { icon: ImagePlus, card: "rounded-xl border-foreground/25 bg-card text-foreground shadow-sm hover:border-foreground/60", badge: "bg-primary/10 text-primary" },
+  approval: { icon: ThumbsUp, card: "rounded-xl border-2 border-primary/60 bg-primary/5 text-foreground hover:border-primary", badge: "bg-primary text-primary-foreground" },
+  publish: { icon: Pin, card: "rounded-xl border-foreground/25 bg-card text-foreground shadow-sm hover:border-foreground/60", badge: "bg-primary/10 text-primary" },
+  results: { icon: ChartNoAxesColumn, card: "rounded-xl border-foreground/25 bg-card text-foreground shadow-sm hover:border-foreground/60", badge: "bg-primary/10 text-primary" },
+  exit: { icon: Flag, card: "rounded-3xl border-transparent bg-muted text-foreground/85 hover:border-foreground/30", badge: "bg-card text-muted-foreground" },
 };
 
 export function StepIcon({ type, className }: { type: StepType; className?: string }) {
@@ -29,10 +33,10 @@ export function StepIcon({ type, className }: { type: StepType; className?: stri
 }
 
 /** What each kind of step means, in the words the caller supplies. */
-export function EmailGraphLegend({ labels }: { labels: Record<StepType, string> }) {
+export function EmailGraphLegend({ labels }: { labels: Partial<Record<StepType, string>> }) {
   return (
     <ul className="flex flex-wrap gap-x-4 gap-y-2 text-xs text-muted-foreground">
-      {STEP_TYPES.map(type => (
+      {STEP_TYPES.filter(type => labels[type]).map(type => (
         <li key={type} className="flex items-center gap-1.5">
           <StepIcon type={type} className={type === "trigger" ? "bg-primary text-primary-foreground" : cn(type === "wait" || type === "exit" ? "bg-muted" : "")} />
           {labels[type]}
@@ -43,14 +47,14 @@ export function EmailGraphLegend({ labels }: { labels: Record<StepType, string> 
 }
 
 /**
- * One email flow, top to bottom. Every step is a button in reading order; the lines are decoration,
+ * One email or Pinterest flow, top to bottom. Every step is a button in reading order; the lines are decoration,
  * and EmailGraphList says the same in words.
  */
 export function EmailGraph<T extends Step>({ nodes, edges, label, typeLabels, note, onSelect }: {
   nodes: T[];
   edges: GraphEdge[];
   label: string;
-  typeLabels: Record<StepType, string>;
+  typeLabels: Record<T["type"], string>;
   /** A short line of numbers, or null when nothing was measured. */
   note: (node: T) => string | null;
   onSelect: (node: T) => void;
@@ -121,7 +125,7 @@ export function EmailGraph<T extends Step>({ nodes, edges, label, typeLabels, no
             >
               <span className="flex w-full items-center gap-1.5 text-[11px] leading-tight opacity-85">
                 <StepIcon type={node.type} />
-                <span className="min-w-0">{typeLabels[node.type]}</span>
+                <span className="min-w-0">{typeLabels[node.type as T["type"]]}</span>
               </span>
               <span className="w-full text-[13px] font-medium leading-snug break-words">
                 <bdi lang="en">{node.title}</bdi>
@@ -139,7 +143,7 @@ export function EmailGraph<T extends Step>({ nodes, edges, label, typeLabels, no
 export function EmailGraphList<T extends Step>({ nodes, edges, typeLabels, then }: {
   nodes: T[];
   edges: GraphEdge[];
-  typeLabels: Record<StepType, string>;
+  typeLabels: Record<T["type"], string>;
   /** For example "Then: {step}". */
   then: string;
 }) {
@@ -153,7 +157,7 @@ export function EmailGraphList<T extends Step>({ nodes, edges, typeLabels, then 
           <li key={id} className="flex gap-3">
             <span className="w-5 shrink-0 text-end text-muted-foreground tabular-nums">{index + 1}.</span>
             <div className="min-w-0">
-              <span className="text-muted-foreground">{typeLabels[node.type]}: </span>
+              <span className="text-muted-foreground">{typeLabels[node.type as T["type"]]}: </span>
               <bdi lang="en" className="font-medium">{node.title}</bdi>
               <ul className="text-xs text-muted-foreground">
                 {edges.filter(edge => edge.from === id).map((edge, position) => (

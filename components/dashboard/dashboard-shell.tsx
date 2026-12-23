@@ -16,6 +16,7 @@ import {
   Mail,
   LogOut,
   Menu,
+  Pin,
   Route,
   Search,
   X,
@@ -40,6 +41,7 @@ const navigation = [
   { id: "journey", icon: Route },
   { id: "seo", icon: ChartNoAxesCombined },
   { id: "email", icon: Mail },
+  { id: "pinterest", icon: Pin },
   { id: "resources", icon: FolderOpen },
   { id: "agreement", icon: CreditCard },
 ] as const;

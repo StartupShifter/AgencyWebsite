@@ -5,11 +5,11 @@ import { json, validBearerToken } from "./httpAuth";
 import { parseEmailAnswer, parseEmailReport, parseEmailWorkflows, parseSlug } from "./emailValidators";
 
 /** The email agents, the agency CLI and these routes share the documents in agents/email_contract/README.md. */
-const authorized = (request: Request) => validBearerToken(request.headers.get("authorization"), process.env.SEO_INGEST_TOKEN);
-const unauthorized = () => json({ error: "Unauthorized." }, 401);
+export const authorized = (request: Request) => validBearerToken(request.headers.get("authorization"), process.env.SEO_INGEST_TOKEN);
+export const unauthorized = () => json({ error: "Unauthorized." }, 401);
 
 /** Runs `parse` on a size-limited JSON body; an error comes back as a ready response. */
-async function read<T>(
+export async function read<T>(
   request: Request, what: string, maxKb: number, parse: (input: unknown) => T,
 ): Promise<{ parsed: T; response?: undefined } | { parsed?: undefined; response: Response }> {
   const tooLarge = () => ({ response: json({ error: `The ${what} is larger than ${maxKb} KB.` }, 413) });
@@ -22,7 +22,7 @@ async function read<T>(
     return { response: json({ error: errorText(error) ?? "The body is not valid JSON." }, 400) };
   }
 }
-const errorText = (error: unknown) => (error instanceof ConvexError && typeof error.data === "string" ? error.data : null);
+export const errorText = (error: unknown) => (error instanceof ConvexError && typeof error.data === "string" ? error.data : null);
 
 export const ingestReport = httpAction(async (ctx, request) => {
   if (!await authorized(request)) return unauthorized();

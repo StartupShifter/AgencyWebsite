@@ -187,26 +187,26 @@ export function parseSlug(value: unknown, path = "client.slug") {
   if (!SLUG.test(slug)) fail(`${path} may only use lowercase letters, numbers and dashes.`);
   return slug;
 }
-function parseClient(value: unknown): Client {
+export function parseClient(value: unknown): Client {
   const raw = object(value, "client", ["slug", "domain", "plan"]);
   const slug = parseSlug(raw.slug);
   const domain = text(raw.domain, "client.domain", 253).toLowerCase();
   if (!/^[a-z0-9.-]+$/.test(domain)) fail("client.domain must be a host name such as shop.example.com, without https:// or a path.");
   return { slug, domain, plan: oneOf(raw.plan, "client.plan", ["one-time", "premium"]) };
 }
-function parseTime(value: unknown, path: string, now: number) {
+export function parseTime(value: unknown, path: string, now: number) {
   const time = count(value, path);
   // One wrong clock would otherwise pin a document as the latest for good.
   if (time > now + 24 * 60 * 60 * 1000) fail(`${path} is in the future. Use epoch milliseconds.`);
   if (time < Date.UTC(2020, 0, 1)) fail(`${path} is too old. Use epoch milliseconds.`);
   return time;
 }
-function matching(value: unknown, path: string, max: number, pattern: RegExp, rule: string) {
+export function matching(value: unknown, path: string, max: number, pattern: RegExp, rule: string) {
   const result = text(value, path, max);
   if (!pattern.test(result)) fail(`${path} ${rule}`);
   return result;
 }
-const parseNotes = (value: unknown, path: string) =>
+export const parseNotes = (value: unknown, path: string) =>
   list(value, path, 8, (note, notePath) => text(note, notePath, 240, true)).filter(Boolean);
 const parseAgent = (value: unknown, path: string) => oneOf(value, path, ["email_agent", "email_agent_premium"]);
 
@@ -313,8 +313,8 @@ function parseNode(value: unknown, path: string): EmailNode {
   });
 }
 
-/** Contract rule 6. Ids and labels are only named when they already passed their own check. */
-export function checkGraph(nodes: EmailNode[], edges: EmailEdge[], path: string) {
+/** Contract rule 6, shared with Pinterest. Ids and labels are only named when they already passed their own check. */
+export function checkGraph(nodes: { id: string; type: string }[], edges: EmailEdge[], path: string) {
   const byId = new Map(nodes.map(node => [node.id, node]));
   if (byId.size !== nodes.length) fail(`${path}.nodes must have different ids.`);
   const triggers = nodes.filter(node => node.type === "trigger");

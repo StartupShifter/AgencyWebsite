@@ -1,11 +1,12 @@
 /**
- * Top-to-bottom layout for one email flow. Kept identical in the client and admin apps
+ * Top-to-bottom layout for one email or Pinterest flow. Kept identical in the client and admin apps
  * (scripts/check-shared-backend.mjs compares the two copies).
  *
  * The longest path runs straight down one column. Every other branch gets the nearest free column,
  * and long connections to the same step share one narrow lane, so they never cross a card.
  */
 export type GraphNode = { id: string; type: "trigger" | "wait" | "condition" | "email" | "exit" };
+export type PinterestNode = { id: string; type: "trigger" | "make" | "condition" | "approval" | "wait" | "publish" | "results" | "exit" };
 export type GraphEdge = { from: string; to: string; label?: string };
 
 type Cell = { layer: number; column: number };
@@ -20,7 +21,7 @@ export type GraphPlan = {
 };
 
 /** Expects a flow that passed the contract's graph rules: one trigger, no loops, every step reachable. */
-export function planGraph(nodes: GraphNode[], edges: GraphEdge[]): GraphPlan {
+export function planGraph(nodes: { id: string }[], edges: GraphEdge[]): GraphPlan {
   const out = new Map<string, string[]>(nodes.map(node => [node.id, []]));
   const incoming = new Map<string, string[]>(nodes.map(node => [node.id, []]));
   for (const { from, to } of edges) {

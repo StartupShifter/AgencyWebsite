@@ -1,6 +1,7 @@
 import { handle as questionnaireAdmin } from "./questionnaireHttp";
 import { ingest as seoReport } from "./seoHttp";
 import { answerRequest, ingestReport, ingestWorkflows, listRequests } from "./emailHttp";
+import * as pinterest from "./pinterestHttp";
 import { httpRouter } from "convex/server";
 import { authComponent, createAuth } from "./auth";
 
@@ -12,4 +13,8 @@ http.route({ path: "/email-report", method: "POST", handler: ingestReport });
 http.route({ path: "/email-workflows", method: "POST", handler: ingestWorkflows });
 http.route({ path: "/email-requests", method: "GET", handler: listRequests });
 http.route({ path: "/email-requests", method: "POST", handler: answerRequest });
+http.route({ path: "/pinterest-report", method: "POST", handler: pinterest.ingestReport });
+http.route({ path: "/pinterest-workflows", method: "POST", handler: pinterest.ingestWorkflows });
+http.route({ path: "/pinterest-requests", method: "GET", handler: pinterest.listRequests });
+http.route({ path: "/pinterest-requests", method: "POST", handler: pinterest.answerRequest });
 export default http;

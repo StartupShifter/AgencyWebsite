@@ -26,8 +26,11 @@ import { SeoOverviewLink, SeoView } from "./seo-view";
 import { useSeoReport } from "./use-seo-report";
 import { EmailOverviewLink, EmailView } from "./email-view";
 import { useEmail } from "./use-email";
+import { PinterestOverviewLink, PinterestView } from "./pinterest-view";
+import { usePinterest } from "./use-pinterest";
 import type { SeoState } from "@/lib/seo-report";
 import type { EmailState } from "@/lib/email-report";
+import type { PinterestState } from "@/lib/pinterest-report";
 import { useI18n } from "@/context/i18n-context";
 
 export function ClientWorkspace({
@@ -36,6 +39,7 @@ export function ClientWorkspace({
   preview = false,
   seoSample,
   emailSample,
+  pinterestSample,
 }: {
   data: WorkspaceData;
   name: string;
@@ -43,12 +47,14 @@ export function ClientWorkspace({
   /** Development preview only: shown instead of the signed-in client's report. */
   seoSample?: SeoState;
   emailSample?: EmailState;
+  pinterestSample?: PinterestState;
 }) {
   const { content } = useI18n();
   const params = useSearchParams();
   const router = useRouter();
   const seo = useSeoReport(seoSample);
   const email = useEmail(emailSample);
+  const pinterest = usePinterest(pinterestSample);
   const pathname = usePathname();
   const completedId = params.get("completedPhase");
   const requestedView = params.get("view");
@@ -57,6 +63,7 @@ export function ClientWorkspace({
     requestedView === "journey" ||
     requestedView === "seo" ||
     requestedView === "email" ||
+    requestedView === "pinterest" ||
     requestedView === "resources" ||
     requestedView === "agreement"
       ? requestedView
@@ -147,6 +154,7 @@ export function ClientWorkspace({
             <>
               <SeoOverviewLink state={seo} onOpen={() => navigate("seo")} />
               <EmailOverviewLink state={email.state} onOpen={() => navigate("email")} />
+              <PinterestOverviewLink state={pinterest.state} onOpen={() => navigate("pinterest")} />
             </>
           }
           model={model}
@@ -183,6 +191,7 @@ export function ClientWorkspace({
       )}
       {view === "seo" && <SeoView state={seo} />}
       {view === "email" && <EmailView {...email} />}
+      {view === "pinterest" && <PinterestView {...pinterest} />}
       {view === "resources" && (
         <ResourcesView
           model={model}

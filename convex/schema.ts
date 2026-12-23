@@ -8,6 +8,12 @@ import {
   emailRequestTableValidator,
   emailWorkflowsTableValidator,
 } from "./emailValidators";
+import {
+  pinterestApprovalTableValidator,
+  pinterestReportTableValidator,
+  pinterestRequestTableValidator,
+  pinterestWorkflowsTableValidator,
+} from "./pinterestValidators";
 import { seoReportTableValidator, seoSiteTableValidator } from "./seoValidators";
 import {
   activityValidator,
@@ -86,7 +92,7 @@ export default defineSchema({
     .index("by_authUserId", ["authUserId"])
     .index("by_authUserId_uploadedAt", ["authUserId", "uploadedAt"])
     .index("by_storageId", ["storageId"]),
-  /** One row per client site that has sent an SEO or email report. Linked to an account by an administrator. */
+  /** One row per client site that has sent an SEO, email or Pinterest report. Linked to an account by an administrator. */
   seoSites: defineTable(seoSiteTableValidator)
     .index("by_slug", ["slug"])
     .index("by_authUserId", ["authUserId"]),
@@ -105,6 +111,16 @@ export default defineSchema({
     .index("by_slug", ["slug"])
     .index("by_slug_status", ["slug", "status"]),
   emailApprovals: defineTable(emailApprovalTableValidator).index("by_slug", ["slug"]),
+  pinterestReports: defineTable(pinterestReportTableValidator)
+    .index("by_slug_generatedAt", ["slug", "generatedAt"])
+    .index("by_slug_reportId", ["slug", "reportId"])
+    .index("by_slug_visible_source_generatedAt", ["slug", "visible", "source", "generatedAt"]),
+  /** The current Pins, boards and flows, one row per site. */
+  pinterestWorkflows: defineTable(pinterestWorkflowsTableValidator).index("by_slug", ["slug"]),
+  pinterestRequests: defineTable(pinterestRequestTableValidator)
+    .index("by_slug", ["slug"])
+    .index("by_slug_status", ["slug", "status"]),
+  pinterestApprovals: defineTable(pinterestApprovalTableValidator).index("by_slug", ["slug"]),
   uploadIntents: defineTable({
     token: v.string(),
     authUserId: v.string(),

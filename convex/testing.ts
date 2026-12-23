@@ -36,7 +36,7 @@ function requireLocalFixtures() {
   if (!["localhost", "127.0.0.1"].includes(new URL(process.env.SITE_URL ?? "https://invalid.test").hostname)) throw new ConvexError("Questionnaire fixtures are local-only.");
 }
 
-/** Remove the sites and rows that verify-seo-reports.mjs and verify-email-dashboard.mjs created. */
+/** Remove the sites and rows that the verify-seo-reports, verify-email-dashboard and verify-pinterest-dashboard scripts created. */
 export const cleanupSeoFixture = internalMutation({
   args: { slug: v.string() }, returns: v.null(),
   handler: async (ctx, { slug }) => {
@@ -44,7 +44,7 @@ export const cleanupSeoFixture = internalMutation({
     if (!/^seo-smoke-[a-f0-9]+$/.test(slug)) throw new ConvexError("Only an SEO smoke-test site may be removed.");
     const reports = await ctx.db.query("seoReports").withIndex("by_slug_generatedAt", q => q.eq("slug", slug)).take(100);
     for (const report of reports) await ctx.db.delete(report._id);
-    for (const table of ["emailReports", "emailWorkflows", "emailRequests", "emailApprovals"] as const) {
+    for (const table of ["emailReports", "emailWorkflows", "emailRequests", "emailApprovals", "pinterestReports", "pinterestWorkflows", "pinterestRequests", "pinterestApprovals"] as const) {
       const rows = await ctx.db.query(table).filter(q => q.eq(q.field("slug"), slug)).take(100);
       for (const row of rows) await ctx.db.delete(row._id);
     }

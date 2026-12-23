@@ -36,27 +36,27 @@ import type { EmailControls } from "./use-email";
 
 const ACTION_ROWS = 6;
 const REQUEST_ROWS = 6;
-const stateStyles = {
+export const stateStyles = {
   on: "bg-[var(--workspace-tint)] text-[var(--commerce-deep)]",
   approved: "bg-[var(--workspace-tint)] text-[var(--commerce-deep)]",
   off: "bg-[var(--workspace-soft)] text-[var(--workspace-muted)]",
   paused: "bg-red-50 text-red-800",
   proposed: "bg-[var(--workspace-warning-surface)] text-[var(--workspace-warning)]",
 };
-const requestStyles: Record<EmailRequest["status"], string> = {
+export const requestStyles: Record<EmailRequest["status"], string> = {
   open: stateStyles.proposed,
   planned: stateStyles.off,
   done: stateStyles.on,
   declined: stateStyles.off,
 };
-const actionStyles: Record<EmailAction["status"], string> = {
+export const actionStyles: Record<EmailAction["status"], string> = {
   needs_you: stateStyles.proposed,
   testing: stateStyles.off,
   suggested: stateStyles.off,
   done: stateStyles.on,
 };
 
-function Pill({ className, children }: { className: string; children: ReactNode }) {
+export function Pill({ className, children }: { className: string; children: ReactNode }) {
   return <span className={`inline-flex shrink-0 items-center rounded-full px-2.5 py-1 text-[11px] font-medium leading-tight ${className}`}>{children}</span>;
 }
 
@@ -495,7 +495,7 @@ function Requests({ requests, flows }: { requests: EmailRequest[]; flows: EmailF
   );
 }
 
-function More({ count }: { count: string }) {
+export function More({ count }: { count: string }) {
   const { content } = useI18n();
   return <p className={`${mutedClass} mt-3 border-t border-[var(--workspace-line)] pt-3`}>{fill(content.dashboard.seo.more, count)}</p>;
 }

@@ -9,6 +9,7 @@ import { api } from "@/convex/_generated/api";
 import { ClientWorkspace } from "@/components/dashboard/client-workspace";
 import { getSeoSample } from "@/components/dashboard/seo-preview-data";
 import { getEmailSample } from "@/components/dashboard/email-preview-data";
+import { getPinterestSample } from "@/components/dashboard/pinterest-preview-data";
 import { DashboardLoading } from "@/components/dashboard/dashboard-shell";
 import { answerText, type WorkspaceData } from "@/lib/onboarding/dashboard";
 import { DEFAULT_DEFINITION } from "@/lib/onboarding/default-definition";
@@ -25,13 +26,14 @@ function PreviewContent() {
   const params = useSearchParams();
   // The SEO view uses sample reports and works without a backend: ?view=seo&seo=premium|busy|one-time|resolved|empty|loading|error
   // The email view does the same: ?view=email&email=premium|one-time|empty|loading|error
-  if (["seo", "email"].some((name) => params.get("view") === name || params.has(name))) {
-    return <SamplePreviewDashboard seo={params.get("seo")} email={params.get("email")} />;
+  // And the Pinterest view: ?view=pinterest&pinterest=premium|live|paused|expired|busy|one-time|empty|loading|error
+  if (["seo", "email", "pinterest"].some((name) => params.get("view") === name || params.has(name))) {
+    return <SamplePreviewDashboard seo={params.get("seo")} email={params.get("email")} pinterest={params.get("pinterest")} />;
   }
   return <PreviewSessionProvider><SavedPreviewDashboard /></PreviewSessionProvider>;
 }
 
-function SamplePreviewDashboard({ seo, email }: { seo: string | null; email: string | null }) {
+function SamplePreviewDashboard({ seo, email, pinterest }: { seo: string | null; email: string | null; pinterest: string | null }) {
   const { content } = useI18n();
   const data: WorkspaceData = {
     draft: null,
@@ -44,7 +46,16 @@ function SamplePreviewDashboard({ seo, email }: { seo: string | null; email: str
     activityLog: [],
     documents: [],
   };
-  return <ClientWorkspace preview name="" data={data} seoSample={getSeoSample(seo)} emailSample={getEmailSample(email)} />;
+  return (
+    <ClientWorkspace
+      preview
+      name=""
+      data={data}
+      seoSample={getSeoSample(seo)}
+      emailSample={getEmailSample(email)}
+      pinterestSample={getPinterestSample(pinterest)}
+    />
+  );
 }
 
 function SavedPreviewDashboard() {

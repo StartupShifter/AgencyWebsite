@@ -19,7 +19,7 @@ export type WorkspaceData = NonNullable<
 >;
 export type WorkspaceDraft = WorkspaceData["draft"];
 export type WorkspaceView =
-  "overview" | "brief" | "journey" | "seo" | "email" | "resources" | "agreement";
+  "overview" | "brief" | "journey" | "seo" | "email" | "pinterest" | "resources" | "agreement";
 export const viewNames = defaultContent.shared.workspaceViewNames as Record<WorkspaceView, string>;
 
 export function getDashboardModel(data: WorkspaceData, content: Content = defaultContent) {
@@ -266,6 +266,7 @@ function workspaceView(value: string | null): WorkspaceView {
     value === "journey" ||
     value === "seo" ||
     value === "email" ||
+    value === "pinterest" ||
     value === "resources" ||
     value === "agreement"
     ? value
