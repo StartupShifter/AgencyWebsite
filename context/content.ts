@@ -10,6 +10,8 @@
  * to its lucide-react icon so this file stays plain data with no React imports.
  */
 
+import { whatsappContent } from "./whatsapp-content";
+
 export type Project = {
   id: string;
   title: string;
@@ -1340,6 +1342,7 @@ export const content = {
       seo: "SEO",
       email: "Email",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Brand & resources",
       agreement: "Agreement & billing",
     } as Record<string, string>,
@@ -1862,6 +1865,7 @@ export const content = {
         click_rate: "Clicked after being shown",
       },
     },
+    whatsapp: whatsappContent,
     agreement: {
       title: "Clear scope. Shared expectations.",
       description:
@@ -2493,6 +2497,7 @@ export const content = {
       seo: "SEO",
       email: "Email",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Brand & resources",
       agreement: "Agreement & billing",
     } as Record<string, string>,

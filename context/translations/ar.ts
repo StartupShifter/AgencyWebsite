@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappAr } from "./whatsapp/ar";
 
 /** Arabic (العربية) localization. */
 export const ar: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const ar: TranslationDictionary = {
       seo: "SEO",
       email: "البريد الإلكتروني",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "العلامة التجارية والموارد",
       agreement: "الاتفاق والفوترة",
     },
@@ -1736,6 +1738,7 @@ export const ar: TranslationDictionary = {
         click_rate: "نُقر بعد عرضه",
       },
     },
+    whatsapp: whatsappAr,
     agreement: {
       title: "نطاق واضح. توقعات مشتركة.",
       description:
@@ -2281,6 +2284,7 @@ export const ar: TranslationDictionary = {
       seo: "SEO",
       email: "البريد الإلكتروني",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "العلامة التجارية والموارد",
       agreement: "الاتفاق والفوترة",
     },

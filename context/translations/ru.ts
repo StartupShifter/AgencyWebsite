@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappRu } from "./whatsapp/ru";
 
 /** Russian (Русский) localization. */
 export const ru: TranslationDictionary = {
@@ -1203,6 +1204,7 @@ export const ru: TranslationDictionary = {
       seo: "SEO",
       email: "Письма",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Бренд и материалы",
       agreement: "Соглашение и оплата",
     },
@@ -1735,6 +1737,7 @@ export const ru: TranslationDictionary = {
         click_rate: "Нажали после показа",
       },
     },
+    whatsapp: whatsappRu,
     agreement: {
       title: "Ясный объём. Общие ожидания.",
       description:
@@ -2308,6 +2311,7 @@ export const ru: TranslationDictionary = {
       seo: "SEO",
       email: "Письма",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Бренд и материалы",
       agreement: "Соглашение и оплата",
     },

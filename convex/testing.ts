@@ -44,7 +44,7 @@ export const cleanupSeoFixture = internalMutation({
     if (!/^seo-smoke-[a-f0-9]+$/.test(slug)) throw new ConvexError("Only an SEO smoke-test site may be removed.");
     const reports = await ctx.db.query("seoReports").withIndex("by_slug_generatedAt", q => q.eq("slug", slug)).take(100);
     for (const report of reports) await ctx.db.delete(report._id);
-    for (const table of ["emailReports", "emailWorkflows", "emailRequests", "emailApprovals", "pinterestReports", "pinterestWorkflows", "pinterestRequests", "pinterestApprovals"] as const) {
+    for (const table of ["emailReports", "emailWorkflows", "emailRequests", "emailApprovals", "whatsappReports", "whatsappWorkflows", "whatsappRequests", "whatsappApprovals", "pinterestReports", "pinterestWorkflows", "pinterestRequests", "pinterestApprovals"] as const) {
       const rows = await ctx.db.query(table).filter(q => q.eq(q.field("slug"), slug)).take(100);
       for (const row of rows) await ctx.db.delete(row._id);
     }

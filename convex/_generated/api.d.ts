@@ -38,6 +38,9 @@ import type * as seoHttp from "../seoHttp.js";
 import type * as seoValidators from "../seoValidators.js";
 import type * as testing from "../testing.js";
 import type * as validateOnboardingDraft from "../validateOnboardingDraft.js";
+import type * as whatsapp from "../whatsapp.js";
+import type * as whatsappHttp from "../whatsappHttp.js";
+import type * as whatsappValidators from "../whatsappValidators.js";
 import type * as workspace from "../workspace.js";
 import type * as workspaceValidators from "../workspaceValidators.js";
 
@@ -78,6 +81,9 @@ declare const fullApi: ApiFromModules<{
   seoValidators: typeof seoValidators;
   testing: typeof testing;
   validateOnboardingDraft: typeof validateOnboardingDraft;
+  whatsapp: typeof whatsapp;
+  whatsappHttp: typeof whatsappHttp;
+  whatsappValidators: typeof whatsappValidators;
   workspace: typeof workspace;
   workspaceValidators: typeof workspaceValidators;
 }>;

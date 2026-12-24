@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappFr } from "./whatsapp/fr";
 
 /** French (Français) localization. */
 export const fr: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const fr: TranslationDictionary = {
       seo: "SEO",
       email: "E-mails",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marque et ressources",
       agreement: "Accord et facturation",
     },
@@ -1718,6 +1720,7 @@ export const fr: TranslationDictionary = {
         click_rate: "Cliquée après affichage",
       },
     },
+    whatsapp: whatsappFr,
     agreement: {
       title: "Périmètre clair. Attentes partagées.",
       description: "L'enregistrement d'engagement confirmé de votre agence, les frais et le statut de vérification.",
@@ -2225,6 +2228,7 @@ export const fr: TranslationDictionary = {
       seo: "SEO",
       email: "E-mails",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marque et ressources",
       agreement: "Accord et facturation",
     },

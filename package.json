@@ -17,6 +17,7 @@
     "test:email-dashboard": "bun --env-file=.env.local scripts/verify-email-dashboard.mjs",
     "check:pinterest": "bun scripts/check-pinterest-graph.ts && bun scripts/check-pinterest-view.ts",
     "test:pinterest-dashboard": "bun --env-file=.env.local scripts/verify-pinterest-dashboard.mjs",
+    "test:whatsapp-dashboard": "bun --env-file=.env.local scripts/verify-whatsapp-dashboard.mjs",
     "check:shared-backend": "node ../next-app/scripts/check-shared-backend.mjs"
   },
   "dependencies": {

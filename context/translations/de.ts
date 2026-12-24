@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappDe } from "./whatsapp/de";
 
 /** German (Deutsch) localization. */
 export const de: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const de: TranslationDictionary = {
       seo: "SEO",
       email: "E-Mails",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marke & Ressourcen",
       agreement: "Vereinbarung & Abrechnung",
     },
@@ -1718,6 +1720,7 @@ export const de: TranslationDictionary = {
         click_rate: "Nach dem Anzeigen angeklickt",
       },
     },
+    whatsapp: whatsappDe,
     agreement: {
       title: "Klarer Umfang. Geteilte Erwartungen.",
       description: "Der bestätigte Projekt-Datensatz Ihrer Agentur, Gebühren und Verifizierungsstatus.",
@@ -2225,6 +2228,7 @@ export const de: TranslationDictionary = {
       seo: "SEO",
       email: "E-Mails",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marke & Ressourcen",
       agreement: "Vereinbarung & Abrechnung",
     },

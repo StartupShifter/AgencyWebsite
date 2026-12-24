@@ -14,6 +14,7 @@ import {
   FolderOpen,
   LayoutGrid,
   Mail,
+  MessageCircle,
   LogOut,
   Menu,
   Pin,
@@ -42,6 +43,7 @@ const navigation = [
   { id: "seo", icon: ChartNoAxesCombined },
   { id: "email", icon: Mail },
   { id: "pinterest", icon: Pin },
+  { id: "whatsapp", icon: MessageCircle },
   { id: "resources", icon: FolderOpen },
   { id: "agreement", icon: CreditCard },
 ] as const;

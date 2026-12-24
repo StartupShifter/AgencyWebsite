@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappZh } from "./whatsapp/zh";
 
 /** Chinese (Simplified) localization. */
 export const zh: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const zh: TranslationDictionary = {
       seo: "SEO",
       email: "邮件",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "品牌与资源",
       agreement: "协议与账单",
     },
@@ -1724,6 +1726,7 @@ export const zh: TranslationDictionary = {
         click_rate: "展示后被点击",
       },
     },
+    whatsapp: whatsappZh,
     agreement: {
       title: "清晰范围。共同期望。",
       description: "您机构已确认的合作记录、费用与核实状态。",
@@ -2260,6 +2263,7 @@ export const zh: TranslationDictionary = {
       seo: "SEO",
       email: "邮件",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "品牌与资源",
       agreement: "协议与账单",
     },

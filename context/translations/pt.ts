@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappPt } from "./whatsapp/pt";
 
 /** Portuguese (Português) localization. */
 export const pt: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const pt: TranslationDictionary = {
       seo: "SEO",
       email: "E-mails",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marca e recursos",
       agreement: "Acordo e faturação",
     },
@@ -1718,6 +1720,7 @@ export const pt: TranslationDictionary = {
         click_rate: "Clicado depois de mostrado",
       },
     },
+    whatsapp: whatsappPt,
     agreement: {
       title: "Âmbito claro. Expectativas partilhadas.",
       description: "O registo de compromisso confirmado da sua agência, as taxas e o estado de verificação.",
@@ -2225,6 +2228,7 @@ export const pt: TranslationDictionary = {
       seo: "SEO",
       email: "E-mails",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marca e recursos",
       agreement: "Acordo e faturação",
     },

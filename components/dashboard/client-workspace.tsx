@@ -31,6 +31,9 @@ import { usePinterest } from "./use-pinterest";
 import type { SeoState } from "@/lib/seo-report";
 import type { EmailState } from "@/lib/email-report";
 import type { PinterestState } from "@/lib/pinterest-report";
+import { WhatsappOverviewLink, WhatsappView } from "./whatsapp-view";
+import { useWhatsapp } from "./use-whatsapp";
+import type { WhatsappState } from "@/lib/whatsapp-report";
 import { useI18n } from "@/context/i18n-context";
 
 export function ClientWorkspace({
@@ -40,6 +43,7 @@ export function ClientWorkspace({
   seoSample,
   emailSample,
   pinterestSample,
+  whatsappSample,
 }: {
   data: WorkspaceData;
   name: string;
@@ -48,6 +52,7 @@ export function ClientWorkspace({
   seoSample?: SeoState;
   emailSample?: EmailState;
   pinterestSample?: PinterestState;
+  whatsappSample?: WhatsappState;
 }) {
   const { content } = useI18n();
   const params = useSearchParams();
@@ -55,6 +60,7 @@ export function ClientWorkspace({
   const seo = useSeoReport(seoSample);
   const email = useEmail(emailSample);
   const pinterest = usePinterest(pinterestSample);
+  const whatsapp = useWhatsapp(whatsappSample);
   const pathname = usePathname();
   const completedId = params.get("completedPhase");
   const requestedView = params.get("view");
@@ -64,6 +70,7 @@ export function ClientWorkspace({
     requestedView === "seo" ||
     requestedView === "email" ||
     requestedView === "pinterest" ||
+    requestedView === "whatsapp" ||
     requestedView === "resources" ||
     requestedView === "agreement"
       ? requestedView
@@ -155,6 +162,7 @@ export function ClientWorkspace({
               <SeoOverviewLink state={seo} onOpen={() => navigate("seo")} />
               <EmailOverviewLink state={email.state} onOpen={() => navigate("email")} />
               <PinterestOverviewLink state={pinterest.state} onOpen={() => navigate("pinterest")} />
+              <WhatsappOverviewLink state={whatsapp.state} onOpen={() => navigate("whatsapp")} />
             </>
           }
           model={model}
@@ -192,6 +200,7 @@ export function ClientWorkspace({
       {view === "seo" && <SeoView state={seo} />}
       {view === "email" && <EmailView {...email} />}
       {view === "pinterest" && <PinterestView {...pinterest} />}
+      {view === "whatsapp" && <WhatsappView {...whatsapp} />}
       {view === "resources" && (
         <ResourcesView
           model={model}

@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappKo } from "./whatsapp/ko";
 
 /** Korean (한국어) localization. */
 export const ko: TranslationDictionary = {
@@ -1195,6 +1196,7 @@ export const ko: TranslationDictionary = {
       seo: "SEO",
       email: "이메일",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "브랜드 및 자료",
       agreement: "계약 및 청구",
     },
@@ -1709,6 +1711,7 @@ export const ko: TranslationDictionary = {
         click_rate: "노출 후 클릭",
       },
     },
+    whatsapp: whatsappKo,
     agreement: {
       title: "명확한 범위. 공유된 기대.",
       description: "에이전시가 확정한 참여 기록, 수수료, 검증 상태.",
@@ -2224,6 +2227,7 @@ export const ko: TranslationDictionary = {
       seo: "SEO",
       email: "이메일",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "브랜드 및 자료",
       agreement: "계약 및 청구",
     },

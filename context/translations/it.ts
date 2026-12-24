@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappIt } from "./whatsapp/it";
 
 /** Italian (Italiano) localization. */
 export const it: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const it: TranslationDictionary = {
       seo: "SEO",
       email: "E-mail",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Brand e risorse",
       agreement: "Accordo e fatturazione",
     },
@@ -1730,6 +1732,7 @@ export const it: TranslationDictionary = {
         click_rate: "Cliccato dopo essere stato mostrato",
       },
     },
+    whatsapp: whatsappIt,
     agreement: {
       title: "Perimetro chiaro. Aspettative condivise.",
       description:
@@ -2280,6 +2283,7 @@ export const it: TranslationDictionary = {
       seo: "SEO",
       email: "E-mail",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Brand e risorse",
       agreement: "Accordo e fatturazione",
     },

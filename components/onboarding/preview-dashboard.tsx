@@ -10,6 +10,7 @@ import { ClientWorkspace } from "@/components/dashboard/client-workspace";
 import { getSeoSample } from "@/components/dashboard/seo-preview-data";
 import { getEmailSample } from "@/components/dashboard/email-preview-data";
 import { getPinterestSample } from "@/components/dashboard/pinterest-preview-data";
+import { getWhatsappSample } from "@/components/dashboard/whatsapp-preview-data";
 import { DashboardLoading } from "@/components/dashboard/dashboard-shell";
 import { answerText, type WorkspaceData } from "@/lib/onboarding/dashboard";
 import { DEFAULT_DEFINITION } from "@/lib/onboarding/default-definition";
@@ -26,14 +27,15 @@ function PreviewContent() {
   const params = useSearchParams();
   // The SEO view uses sample reports and works without a backend: ?view=seo&seo=premium|busy|one-time|resolved|empty|loading|error
   // The email view does the same: ?view=email&email=premium|one-time|empty|loading|error
+  // And WhatsApp: ?view=whatsapp&whatsapp=premium|one-time|not-connected|empty|loading|error (and on|approved|paused|problem|not-connected-approved)
   // And the Pinterest view: ?view=pinterest&pinterest=premium|live|paused|expired|busy|one-time|empty|loading|error
-  if (["seo", "email", "pinterest"].some((name) => params.get("view") === name || params.has(name))) {
-    return <SamplePreviewDashboard seo={params.get("seo")} email={params.get("email")} pinterest={params.get("pinterest")} />;
+  if (["seo", "email", "whatsapp", "pinterest"].some((name) => params.get("view") === name || params.has(name))) {
+    return <SamplePreviewDashboard seo={params.get("seo")} email={params.get("email")} whatsapp={params.get("whatsapp")} pinterest={params.get("pinterest")} />;
   }
   return <PreviewSessionProvider><SavedPreviewDashboard /></PreviewSessionProvider>;
 }
 
-function SamplePreviewDashboard({ seo, email, pinterest }: { seo: string | null; email: string | null; pinterest: string | null }) {
+function SamplePreviewDashboard({ seo, email, whatsapp, pinterest }: { seo: string | null; email: string | null; whatsapp: string | null; pinterest: string | null }) {
   const { content } = useI18n();
   const data: WorkspaceData = {
     draft: null,
@@ -53,6 +55,7 @@ function SamplePreviewDashboard({ seo, email, pinterest }: { seo: string | null;
       data={data}
       seoSample={getSeoSample(seo)}
       emailSample={getEmailSample(email)}
+      whatsappSample={getWhatsappSample(whatsapp)}
       pinterestSample={getPinterestSample(pinterest)}
     />
   );

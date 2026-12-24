@@ -16,6 +16,12 @@ import {
 } from "./pinterestValidators";
 import { seoReportTableValidator, seoSiteTableValidator } from "./seoValidators";
 import {
+  whatsappApprovalTableValidator,
+  whatsappReportTableValidator,
+  whatsappRequestTableValidator,
+  whatsappWorkflowsTableValidator,
+} from "./whatsappValidators";
+import {
   activityValidator,
   documentValidator,
   projectStageValidator,
@@ -92,7 +98,7 @@ export default defineSchema({
     .index("by_authUserId", ["authUserId"])
     .index("by_authUserId_uploadedAt", ["authUserId", "uploadedAt"])
     .index("by_storageId", ["storageId"]),
-  /** One row per client site that has sent an SEO, email or Pinterest report. Linked to an account by an administrator. */
+  /** One row per client site that has sent an SEO, email, WhatsApp or Pinterest report. Linked to an account by an administrator. */
   seoSites: defineTable(seoSiteTableValidator)
     .index("by_slug", ["slug"])
     .index("by_authUserId", ["authUserId"]),
@@ -121,6 +127,16 @@ export default defineSchema({
     .index("by_slug", ["slug"])
     .index("by_slug_status", ["slug", "status"]),
   pinterestApprovals: defineTable(pinterestApprovalTableValidator).index("by_slug", ["slug"]),
+  whatsappReports: defineTable(whatsappReportTableValidator)
+    .index("by_slug_generatedAt", ["slug", "generatedAt"])
+    .index("by_slug_reportId", ["slug", "reportId"])
+    .index("by_slug_visible_source_generatedAt", ["slug", "visible", "source", "generatedAt"]),
+  /** The current WhatsApp flows, one row per site. */
+  whatsappWorkflows: defineTable(whatsappWorkflowsTableValidator).index("by_slug", ["slug"]),
+  whatsappRequests: defineTable(whatsappRequestTableValidator)
+    .index("by_slug", ["slug"])
+    .index("by_slug_status", ["slug", "status"]),
+  whatsappApprovals: defineTable(whatsappApprovalTableValidator).index("by_slug", ["slug"]),
   uploadIntents: defineTable({
     token: v.string(),
     authUserId: v.string(),

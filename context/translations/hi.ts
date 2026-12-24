@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappHi } from "./whatsapp/hi";
 
 /** Hindi (हिन्दी) localization. */
 export const hi: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const hi: TranslationDictionary = {
       seo: "SEO",
       email: "ईमेल",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "ब्रांड और संसाधन",
       agreement: "समझौता और बिलिंग",
     },
@@ -1718,6 +1720,7 @@ export const hi: TranslationDictionary = {
         click_rate: "दिखने के बाद क्लिक किया गया",
       },
     },
+    whatsapp: whatsappHi,
     agreement: {
       title: "स्पष्ट दायरा। साझा अपेक्षाएँ।",
       description: "आपकी एजेंसी का पुष्ट किया गया प्रोजेक्ट रिकॉर्ड, शुल्क और सत्यापन स्थिति।",
@@ -2239,6 +2242,7 @@ export const hi: TranslationDictionary = {
       seo: "SEO",
       email: "ईमेल",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "ब्रांड और संसाधन",
       agreement: "समझौता और बिलिंग",
     },

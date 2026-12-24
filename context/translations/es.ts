@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappEs } from "./whatsapp/es";
 
 /** Spanish (Español) localization. */
 export const es: TranslationDictionary = {
@@ -1202,6 +1203,7 @@ export const es: TranslationDictionary = {
       seo: "SEO",
       email: "Correos",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marca y recursos",
       agreement: "Acuerdo y facturación",
     },
@@ -1718,6 +1720,7 @@ export const es: TranslationDictionary = {
         click_rate: "Clics después de mostrarse",
       },
     },
+    whatsapp: whatsappEs,
     agreement: {
       title: "Alcance claro. Expectativas compartidas.",
       description: "El registro de proyecto confirmado, las tarifas y el estado de verificación de tu agencia.",
@@ -2225,6 +2228,7 @@ export const es: TranslationDictionary = {
       seo: "SEO",
       email: "Correos",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "Marca y recursos",
       agreement: "Acuerdo y facturación",
     },

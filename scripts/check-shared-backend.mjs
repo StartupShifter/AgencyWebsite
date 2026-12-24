@@ -15,7 +15,7 @@ for (const folder of ["convex", "lib/onboarding"]) {
   }
 }
 assert.equal(await readFile(path.join(client, "context/content.ts"), "utf8"), await readFile(path.join(admin, "context/content.ts"), "utf8"), "Shared backend copy constants must match.");
-for (const name of ["lib/email-graph.ts", "components/email-graph.tsx"]) {
+for (const name of ["lib/email-graph.ts", "components/email-graph.tsx", "lib/whatsapp-graph.ts", "components/whatsapp-graph.tsx", "context/whatsapp-content.ts"]) {
   assert.equal(await readFile(path.join(client, name), "utf8"), await readFile(path.join(admin, name), "utf8"), `Shared source drift: ${name}.`);
 }
 if (process.argv.includes("--environment")) {

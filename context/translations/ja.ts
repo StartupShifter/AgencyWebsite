@@ -1,4 +1,5 @@
 import type { TranslationDictionary } from "../i18n";
+import { whatsappJa } from "./whatsapp/ja";
 
 /** Japanese (日本語) localization. */
 export const ja: TranslationDictionary = {
@@ -1206,6 +1207,7 @@ export const ja: TranslationDictionary = {
       seo: "SEO",
       email: "メール",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "ブランドとリソース",
       agreement: "契約と請求",
     },
@@ -1732,6 +1734,7 @@ export const ja: TranslationDictionary = {
         click_rate: "表示後にクリックされた割合",
       },
     },
+    whatsapp: whatsappJa,
     agreement: {
       title: "明確なスコープ。共有する期待。",
       description:
@@ -2276,6 +2279,7 @@ export const ja: TranslationDictionary = {
       seo: "SEO",
       email: "メール",
       pinterest: "Pinterest",
+      whatsapp: "WhatsApp",
       resources: "ブランドとリソース",
       agreement: "契約と請求",
     },
